@@ -1,0 +1,6 @@
+SPACE FRAGMENTS - VERSÃO 7
+Abra project.godot no Godot compatível com o projeto original (4.7).
+Fase 02: mapa2.tscn é a versão editada do antigo mapa3, com o TileMap de Node2D2 preservado em TerrenoOriginal. Originais guardados em backup como texto.
+Planetas: GIFs convertidos para SpriteFrames em loop, superfícies unidirecionais para salto. Fundo azul enviado, entrada metálica original, ambiente sonoro sintetizado.
+A/D ou setas: movimento; Espaço: salto; F: tiro; E: entrar.
+Não foi possível executar Godot neste ambiente; confira a jogabilidade e ajuste os saltos se necessário.

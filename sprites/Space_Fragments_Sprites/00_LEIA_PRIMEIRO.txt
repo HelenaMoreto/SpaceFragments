@@ -1,0 +1,13 @@
+SPACE FRAGMENTS — SPRITES ORGANIZADOS PARA GODOT
+
+01_Plataformas_e_estruturas: 3 folhas industriais de primeiro plano (32 x 32 pixels por tile). No TileSet, configure tamanho da região 32 x 32, margem 0 e separação 0. Configure colisões apenas nos tiles sólidos.
+02_Inimigos: gosma alienígena (22 x 9), devorador alienígena (20 x 7), robô voador (30 x 15). Cada animação tem sua folha original e quadros individuais com dimensões preservadas; use AnimatedSprite2D. Os quadros estão na ordem de leitura (esquerda para direita, cima para baixo); o projétil contém quadros transparentes iniciais originais. Consulte 07_Guias_do_Godot/grades_das_animacoes.txt.
+03_Itens_coletaveis: duas resoluções da mesma folha; grades 8 x 8 e 16 x 16, respectivamente. Escolha a que se encaixar na escala do personagem.
+04_Fundos_e_paralaxe: 8 planetas, 4 outros corpos celestes e uma folha de estrelas pequenas; 4 fundos industriais. Os planetas são PNGs estáticos transparentes renderizados dos shaders e parâmetros originais do PixelPlanets, sem executar o projeto Godot. Use Sprite2D dentro de Parallax2D, com scroll_scale menor que 1 para fundos distantes. Ajuste a escala do Sprite2D para aumentar o tamanho sem modificar o arquivo.
+05_Personagens: robô industrial, quadros originais de 32 x 32 e folhas de parado, andando e pulando.
+06_Licencas_e_creditos: licenças originais. Industrial Tileset/Assets: Atomic Realm Assets, https://atomicrealm.itch.io — uso e edição em jogos permitidos; não repacotar para terceiros, revender ou redistribuir os assets. Esta organização é para uso pessoal no seu projeto. Weak Enemies: Chriss Ulysseo — uso comercial e modificações permitidos, não revender os assets. PixelPlanets: Deep-Fold, MIT, https://deep-fold.itch.io/pixel-planet-generator.
+07_Guias_do_Godot: guias originais do tileset e referência de grades das animações.
+
+Para pixel art, use Texture Filter = Nearest (no CanvasItem ou nas configurações do projeto). Extraia o ZIP e copie para res:// apenas as pastas que vai usar. Não importe a pasta de licenças/guias como sprites do jogo.
+
+Removidos: arquivos .git, caches de importação, scripts/cenas do gerador procedural (mantenha o ZIP original se quiser criar variações), arquivos de edição Aseprite, amostras GIF, modelo de tileset e textos de apresentação redundantes. Os PNGs de plataforma, fundos, itens e folhas dos inimigos não foram redimensionados. Os nomes dos arquivos e pastas de uso foram traduzidos; as imagens de licença e guias originais não foram alteradas.

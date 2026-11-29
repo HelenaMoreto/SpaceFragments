@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="AudioStream" path="res://sons/orbita_profunda_v8.ogg" id="1"]
+[ext_resource type="Script" path="res://scripts/musica.gd" id="2"]
+
+[node name="Musica" type="AudioStreamPlayer"]
+stream = ExtResource("1")
+volume_db = -17.0
+script = ExtResource("2")

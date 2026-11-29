@@ -1,0 +1,29 @@
+SPACE 6 - GUIA RAPIDO
+
+O que mudou:
+- HUD de vida agora mostra so os coracoes, sem caixa.
+- Mapa 2 foi refeito: sem checkpoints, mais escuro, mais vertical e com wall jump.
+- Existem inimigos corpo a corpo e inimigos que atiram.
+- A musica foi trocada por uma trilha espacial menos repetitiva.
+
+Como testar:
+1. Abra o projeto no Godot.
+2. Pressione F5 para jogar desde o menu.
+3. Para testar so a fase 2, abra scenes/mapa2.tscn e pressione F6.
+
+Controles:
+- A / D ou setas: andar
+- Espaço: pular
+- F: atirar
+- E ou clique: entrar na base segura no final
+
+Onde editar a fase 2:
+- Fundos: node Fundos
+- Plataformas: Cenario > Plataformas
+- Enfeites: Cenario > Decoracoes
+- Inimigos: node Inimigos
+- Saida final: node BaseSegura
+
+Wall jump:
+- Encoste na parede no ar e aperte Espaço para saltar para a parede oposta.
+- O personagem desliza mais devagar na parede para facilitar a subida.

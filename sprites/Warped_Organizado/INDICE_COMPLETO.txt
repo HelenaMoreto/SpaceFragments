@@ -1,0 +1,173 @@
+INDICE COMPLETO: destino | dimensoes (imagens) | origem
+
+01_Personagens/Protagonista/Demonstracoes_GIF/agachar.gif | 80x80 | warped-files/Assets/GIF/player/player-duck.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/agarrar_parede.gif | 80x80 | warped-files/Assets/GIF/player/player-cling.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/atirar_para_cima.gif | 80x80 | warped-files/Assets/GIF/player/player-shoot-up.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/correr.gif | 80x80 | warped-files/Assets/GIF/player/player-run.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/correr_e_atirar.gif | 80x80 | warped-files/Assets/GIF/player/player-run-shoot.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/em_pe.gif | 80x80 | warped-files/Assets/GIF/player/player-stand.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/exemplo_de_pulo.gif | 158x80 | warped-files/Assets/GIF/player/player-jump-example.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/parado.gif | 80x80 | warped-files/Assets/GIF/player/player-idle.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/pular.gif | 80x80 | warped-files/Assets/GIF/player/player-jump.gif
+01_Personagens/Protagonista/Demonstracoes_GIF/receber_dano.gif | 80x80 | warped-files/Assets/GIF/player/player-hurt.gif
+01_Personagens/Protagonista/Editaveis/agachar.psd |  | warped-files/Assets/PSD/sprites/player/player-duck.psd
+01_Personagens/Protagonista/Editaveis/agarrar_parede.psd |  | warped-files/Assets/PSD/sprites/player/player-cling.psd
+01_Personagens/Protagonista/Editaveis/atirar_para_cima.psd |  | warped-files/Assets/PSD/sprites/player/player-shoot-up.psd
+01_Personagens/Protagonista/Editaveis/correr.psd |  | warped-files/Assets/PSD/sprites/player/player-run.psd
+01_Personagens/Protagonista/Editaveis/correr_e_atirar.psd |  | warped-files/Assets/PSD/sprites/player/player-run-shoot.psd
+01_Personagens/Protagonista/Editaveis/em_pe.psd |  | warped-files/Assets/PSD/sprites/player/player-stand.psd
+01_Personagens/Protagonista/Editaveis/exemplo_de_pulo.psd |  | warped-files/Assets/PSD/sprites/player/player-jump-example.psd
+01_Personagens/Protagonista/Editaveis/parado.psd |  | warped-files/Assets/PSD/sprites/player/player-idle.psd
+01_Personagens/Protagonista/Editaveis/pular.psd |  | warped-files/Assets/PSD/sprites/player/player-jump.psd
+01_Personagens/Protagonista/Editaveis/receber_dano.psd |  | warped-files/Assets/PSD/sprites/player/player-hurt.psd
+01_Personagens/Protagonista/Folhas_de_animacao/agachar.png | 80x80 | warped-files/Assets/PNG/spritesheets/player/player-duck.png
+01_Personagens/Protagonista/Folhas_de_animacao/agarrar_parede.png | 80x80 | warped-files/Assets/PNG/spritesheets/player/player-cling.png
+01_Personagens/Protagonista/Folhas_de_animacao/atirar_para_cima.png | 80x80 | warped-files/Assets/PNG/spritesheets/player/player-shoot-up.png
+01_Personagens/Protagonista/Folhas_de_animacao/correr.png | 800x80 | warped-files/Assets/PNG/spritesheets/player/player-run.png
+01_Personagens/Protagonista/Folhas_de_animacao/correr_e_atirar.png | 800x80 | warped-files/Assets/PNG/spritesheets/player/player-run-shoot.png
+01_Personagens/Protagonista/Folhas_de_animacao/em_pe.png | 240x80 | warped-files/Assets/PNG/spritesheets/player/player-stand.png
+01_Personagens/Protagonista/Folhas_de_animacao/parado.png | 320x80 | warped-files/Assets/PNG/spritesheets/player/player-idle.png
+01_Personagens/Protagonista/Folhas_de_animacao/pular.png | 480x80 | warped-files/Assets/PNG/spritesheets/player/player-jump.png
+01_Personagens/Protagonista/Folhas_de_animacao/receber_dano.png | 160x80 | warped-files/Assets/PNG/spritesheets/player/player-hurt.png
+01_Personagens/Protagonista/Quadros_separados/agachar/agachar.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-duck/player-duck.png
+01_Personagens/Protagonista/Quadros_separados/agarrar_parede/agarrar_parede.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-cling/player-cling.png
+01_Personagens/Protagonista/Quadros_separados/atirar_para_cima/atirar_para_cima.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-shoot-up/player-shoot-up.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_01.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-1.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_02.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-2.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_03.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-3.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_04.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-4.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_05.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-5.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_06.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-6.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_07.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-7.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_08.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-8.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_09.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-9.png
+01_Personagens/Protagonista/Quadros_separados/correr/correr_10.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run/player-run-10.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_01.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-1.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_02.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-2.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_03.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-3.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_04.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-4.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_05.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-5.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_06.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-6.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_07.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-7.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_08.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-8.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_09.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-9.png
+01_Personagens/Protagonista/Quadros_separados/correr_e_atirar/correr_e_atirar_10.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-run-shot/player-run-shot-10.png
+01_Personagens/Protagonista/Quadros_separados/em_pe/em_pe_01.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-stand/player-stand-1.png
+01_Personagens/Protagonista/Quadros_separados/em_pe/em_pe_02.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-stand/player-stand-2.png
+01_Personagens/Protagonista/Quadros_separados/em_pe/em_pe_03.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-stand/player-stand-3.png
+01_Personagens/Protagonista/Quadros_separados/parado/parado_01.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-idle/player-idle-1.png
+01_Personagens/Protagonista/Quadros_separados/parado/parado_02.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-idle/player-idle-2.png
+01_Personagens/Protagonista/Quadros_separados/parado/parado_03.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-idle/player-idle-3.png
+01_Personagens/Protagonista/Quadros_separados/parado/parado_04.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-idle/player-idle-4.png
+01_Personagens/Protagonista/Quadros_separados/pular/pular_01.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-jump/player-jump-1.png
+01_Personagens/Protagonista/Quadros_separados/pular/pular_02.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-jump/player-jump-2.png
+01_Personagens/Protagonista/Quadros_separados/pular/pular_03.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-jump/player-jump-3.png
+01_Personagens/Protagonista/Quadros_separados/pular/pular_04.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-jump/player-jump-4.png
+01_Personagens/Protagonista/Quadros_separados/pular/pular_05.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-jump/player-jump-5.png
+01_Personagens/Protagonista/Quadros_separados/pular/pular_06.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-jump/player-jump-6.png
+01_Personagens/Protagonista/Quadros_separados/receber_dano/receber_dano_01.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-hurt/player-hurt-1.png
+01_Personagens/Protagonista/Quadros_separados/receber_dano/receber_dano_02.png | 80x80 | warped-files/Assets/PNG/sprites/player/player-hurt/player-hurt-2.png
+02_Inimigos/Caranguejo/Demonstracoes_GIF/caranguejo_andando.gif | 48x32 | warped-files/Assets/GIF/enemies/crab-walk.gif
+02_Inimigos/Caranguejo/Demonstracoes_GIF/caranguejo_parado.gif | 48x32 | warped-files/Assets/GIF/enemies/crab-idle.gif
+02_Inimigos/Caranguejo/Editaveis/caranguejo_andando.psd |  | warped-files/Assets/PSD/sprites/enemies/crab-walk.psd
+02_Inimigos/Caranguejo/Editaveis/caranguejo_parado.psd |  | warped-files/Assets/PSD/sprites/enemies/crab-idle.psd
+02_Inimigos/Caranguejo/Folhas_de_animacao/caranguejo_andando.png | 192x32 | warped-files/Assets/PNG/spritesheets/enemies/crab-walk.png
+02_Inimigos/Caranguejo/Folhas_de_animacao/caranguejo_parado.png | 192x32 | warped-files/Assets/PNG/spritesheets/enemies/crab-idle.png
+02_Inimigos/Caranguejo/Quadros_separados/caranguejo_andando/caranguejo_andando_01.png | 48x32 | warped-files/Assets/PNG/sprites/enemies/crab-walk/crab-walk-1.png
+02_Inimigos/Caranguejo/Quadros_separados/caranguejo_andando/caranguejo_andando_02.png | 48x32 | warped-files/Assets/PNG/sprites/enemies/crab-walk/crab-walk-2.png
+02_Inimigos/Caranguejo/Quadros_separados/caranguejo_andando/caranguejo_andando_03.png | 48x32 | warped-files/Assets/PNG/sprites/enemies/crab-walk/crab-walk-3.png
+02_Inimigos/Caranguejo/Quadros_separados/caranguejo_andando/caranguejo_andando_04.png | 48x32 | warped-files/Assets/PNG/sprites/enemies/crab-walk/crab-walk-4.png
+02_Inimigos/Caranguejo/Quadros_separados/caranguejo_parado/caranguejo_parado_01.png | 48x32 | warped-files/Assets/PNG/sprites/enemies/crab-idle/crab-idle-1.png
+02_Inimigos/Caranguejo/Quadros_separados/caranguejo_parado/caranguejo_parado_02.png | 48x32 | warped-files/Assets/PNG/sprites/enemies/crab-idle/crab-idle-2.png
+02_Inimigos/Caranguejo/Quadros_separados/caranguejo_parado/caranguejo_parado_03.png | 48x32 | warped-files/Assets/PNG/sprites/enemies/crab-idle/crab-idle-3.png
+02_Inimigos/Caranguejo/Quadros_separados/caranguejo_parado/caranguejo_parado_04.png | 48x32 | warped-files/Assets/PNG/sprites/enemies/crab-idle/crab-idle-4.png
+02_Inimigos/Polvo/Demonstracoes_GIF/polvo.gif | 28x37 | warped-files/Assets/GIF/enemies/octopus.gif
+02_Inimigos/Polvo/Editaveis/polvo.psd |  | warped-files/Assets/PSD/sprites/enemies/octopus.psd
+02_Inimigos/Polvo/Folhas_de_animacao/polvo.png | 112x37 | warped-files/Assets/PNG/spritesheets/enemies/octopus.png
+02_Inimigos/Polvo/Quadros_separados/polvo/polvo_01.png | 28x37 | warped-files/Assets/PNG/sprites/enemies/octopus/octopus-1.png
+02_Inimigos/Polvo/Quadros_separados/polvo/polvo_02.png | 28x37 | warped-files/Assets/PNG/sprites/enemies/octopus/octopus-2.png
+02_Inimigos/Polvo/Quadros_separados/polvo/polvo_03.png | 28x37 | warped-files/Assets/PNG/sprites/enemies/octopus/octopus-3.png
+02_Inimigos/Polvo/Quadros_separados/polvo/polvo_04.png | 28x37 | warped-files/Assets/PNG/sprites/enemies/octopus/octopus-4.png
+02_Inimigos/Saltador/Demonstracoes_GIF/saltador_parado.gif | 47x32 | warped-files/Assets/GIF/enemies/jumper-idle.gif
+02_Inimigos/Saltador/Demonstracoes_GIF/saltador_pulando.gif | 47x32 | warped-files/Assets/GIF/enemies/jumper-jump.gif
+02_Inimigos/Saltador/Editaveis/saltador_parado.psd |  | warped-files/Assets/PSD/sprites/enemies/jumper-idle.psd
+02_Inimigos/Saltador/Editaveis/saltador_pulando.psd |  | warped-files/Assets/PSD/sprites/enemies/jumper-jump.psd
+02_Inimigos/Saltador/Folhas_de_animacao/saltador_parado.png | 188x32 | warped-files/Assets/PNG/spritesheets/enemies/jumper-idle.png
+02_Inimigos/Saltador/Folhas_de_animacao/saltador_pulando.png | 47x32 | warped-files/Assets/PNG/spritesheets/enemies/jumper-jump.png
+02_Inimigos/Saltador/Quadros_separados/saltador_parado/saltador_parado_01.png | 47x32 | warped-files/Assets/PNG/sprites/enemies/jumper-idle/jumper-idle-1.png
+02_Inimigos/Saltador/Quadros_separados/saltador_parado/saltador_parado_02.png | 47x32 | warped-files/Assets/PNG/sprites/enemies/jumper-idle/jumper-idle-2.png
+02_Inimigos/Saltador/Quadros_separados/saltador_parado/saltador_parado_03.png | 47x32 | warped-files/Assets/PNG/sprites/enemies/jumper-idle/jumper-idle-3.png
+02_Inimigos/Saltador/Quadros_separados/saltador_parado/saltador_parado_04.png | 47x32 | warped-files/Assets/PNG/sprites/enemies/jumper-idle/jumper-idle-4.png
+02_Inimigos/Saltador/Quadros_separados/saltador_pulando/saltador_pulando.png | 47x32 | warped-files/Assets/PNG/sprites/enemies/jumper-jump/jumper-jump.png
+03_Efeitos/Disparo/Demonstracoes_GIF/disparo.gif | 6x4 | warped-files/Assets/GIF/Fx/shot.gif
+03_Efeitos/Disparo/Editaveis/disparo.psd |  | warped-files/Assets/PSD/sprites/FX/shot.psd
+03_Efeitos/Disparo/Folhas_de_animacao/disparo.png | 12x4 | warped-files/Assets/PNG/spritesheets/Fx/shot.png
+03_Efeitos/Disparo/Quadros_separados/disparo/disparo_01.png | 6x4 | warped-files/Assets/PNG/sprites/Fx/shot/shot-1.png
+03_Efeitos/Disparo/Quadros_separados/disparo/disparo_02.png | 6x4 | warped-files/Assets/PNG/sprites/Fx/shot/shot-2.png
+03_Efeitos/Impacto/Demonstracoes_GIF/impacto.gif | 12x12 | warped-files/Assets/GIF/Fx/impact.gif
+03_Efeitos/Impacto/Folhas_de_animacao/impacto.png | 48x12 | warped-files/Assets/PNG/spritesheets/Fx/impact.png
+03_Efeitos/Impacto/Quadros_separados/impacto/impacto_01.png | 12x12 | warped-files/Assets/PNG/sprites/Fx/impact/impact-1.png
+03_Efeitos/Impacto/Quadros_separados/impacto/impacto_02.png | 12x12 | warped-files/Assets/PNG/sprites/Fx/impact/impact-2.png
+03_Efeitos/Impacto/Quadros_separados/impacto/impacto_03.png | 12x12 | warped-files/Assets/PNG/sprites/Fx/impact/impact-3.png
+03_Efeitos/Impacto/Quadros_separados/impacto/impacto_04.png | 12x12 | warped-files/Assets/PNG/sprites/Fx/impact/impact-4.png
+03_Efeitos/Impacto/Quadros_separados/impacto/impacto_05.png | 12x12 | warped-files/Assets/PNG/sprites/Fx/impact/impact-5.png
+03_Efeitos/Melhoria_coletavel/Demonstracoes_GIF/melhoria_coletavel.gif | 23x21 | warped-files/Assets/GIF/Fx/power-up.gif
+03_Efeitos/Melhoria_coletavel/Editaveis/melhoria_coletavel.psd |  | warped-files/Assets/PSD/sprites/FX/power-up.psd
+03_Efeitos/Melhoria_coletavel/Folhas_de_animacao/melhoria_coletavel.png | 161x21 | warped-files/Assets/PNG/spritesheets/Fx/power-up.png
+03_Efeitos/Melhoria_coletavel/Quadros_separados/melhoria_coletavel/melhoria_coletavel_01.png | 23x21 | warped-files/Assets/PNG/sprites/Fx/power-up/power-up-1.png
+03_Efeitos/Melhoria_coletavel/Quadros_separados/melhoria_coletavel/melhoria_coletavel_02.png | 23x21 | warped-files/Assets/PNG/sprites/Fx/power-up/power-up-2.png
+03_Efeitos/Melhoria_coletavel/Quadros_separados/melhoria_coletavel/melhoria_coletavel_03.png | 23x21 | warped-files/Assets/PNG/sprites/Fx/power-up/power-up-3.png
+03_Efeitos/Melhoria_coletavel/Quadros_separados/melhoria_coletavel/melhoria_coletavel_04.png | 23x21 | warped-files/Assets/PNG/sprites/Fx/power-up/power-up-4.png
+03_Efeitos/Melhoria_coletavel/Quadros_separados/melhoria_coletavel/melhoria_coletavel_05.png | 23x21 | warped-files/Assets/PNG/sprites/Fx/power-up/power-up-5.png
+03_Efeitos/Melhoria_coletavel/Quadros_separados/melhoria_coletavel/melhoria_coletavel_06.png | 23x21 | warped-files/Assets/PNG/sprites/Fx/power-up/power-up-6.png
+03_Efeitos/Melhoria_coletavel/Quadros_separados/melhoria_coletavel/melhoria_coletavel_07.png | 23x21 | warped-files/Assets/PNG/sprites/Fx/power-up/power-up-7.png
+03_Efeitos/Morte_do_inimigo/Demonstracoes_GIF/morte_do_inimigo.gif | 67x48 | warped-files/Assets/GIF/Fx/enemy-death.gif
+03_Efeitos/Morte_do_inimigo/Editaveis/morte_do_inimigo.psd |  | warped-files/Assets/PSD/sprites/FX/enemy-death.psd
+03_Efeitos/Morte_do_inimigo/Folhas_de_animacao/morte_do_inimigo.png | 335x48 | warped-files/Assets/PNG/spritesheets/Fx/enemy-death.png
+03_Efeitos/Morte_do_inimigo/Quadros_separados/morte_do_inimigo/morte_do_inimigo_01.png | 67x48 | warped-files/Assets/PNG/sprites/Fx/enemy-death/enemy-death-1.png
+03_Efeitos/Morte_do_inimigo/Quadros_separados/morte_do_inimigo/morte_do_inimigo_02.png | 67x48 | warped-files/Assets/PNG/sprites/Fx/enemy-death/enemy-death-2.png
+03_Efeitos/Morte_do_inimigo/Quadros_separados/morte_do_inimigo/morte_do_inimigo_03.png | 67x48 | warped-files/Assets/PNG/sprites/Fx/enemy-death/enemy-death-3.png
+03_Efeitos/Morte_do_inimigo/Quadros_separados/morte_do_inimigo/morte_do_inimigo_04.png | 67x48 | warped-files/Assets/PNG/sprites/Fx/enemy-death/enemy-death-4.png
+03_Efeitos/Morte_do_inimigo/Quadros_separados/morte_do_inimigo/morte_do_inimigo_05.png | 67x48 | warped-files/Assets/PNG/sprites/Fx/enemy-death/enemy-death-5.png
+04_Fundos/Camadas_para_Parallax/fundo.png | 240x176 | warped-files/Assets/PNG/environment/layers/background.png
+04_Fundos/Camadas_para_Parallax/plano_intermediario.png | 272x176 | warped-files/Assets/PNG/environment/layers/middleground.png
+04_Fundos/Camadas_para_Parallax/plano_intermediario_sem_fungos.png | 272x176 | warped-files/Assets/PNG/environment/layers/middleground-no-fungus.png
+05_Cenarios_e_plataformas/Blocos_e_estruturas/blocos_do_cenario.png | 384x192 | warped-files/Assets/PNG/environment/layers/tilesets.png
+05_Cenarios_e_plataformas/Blocos_e_estruturas/paredes.png | 160x128 | warped-files/Assets/PNG/environment/layers/walls.png
+05_Cenarios_e_plataformas/Demonstracao/demonstracao_do_cenario.png | 1056x352 | warped-files/Assets/PNG/environment/environment-preview.png
+05_Cenarios_e_plataformas/Editaveis/cenario_editavel.psd |  | warped-files/Assets/PSD/environment/environment.psd
+06_Objetos_e_decoracoes/Folhas_de_objetos/folha_de_objetos.png | 240x160 | warped-files/Assets/PNG/environment/layers/props.png
+06_Objetos_e_decoracoes/Imagens/cabeca_de_pedra.png | 55x51 | warped-files/Assets/PNG/environment/props/stone-head.png
+06_Objetos_e_decoracoes/Imagens/estalactite.png | 38x53 | warped-files/Assets/PNG/environment/props/stalactite.png
+06_Objetos_e_decoracoes/Imagens/pedra.png | 48x40 | warped-files/Assets/PNG/environment/props/stone.png
+06_Objetos_e_decoracoes/Imagens/planta_grande.png | 36x48 | warped-files/Assets/PNG/environment/props/plant-big.png
+06_Objetos_e_decoracoes/Imagens/planta_pequena.png | 27x32 | warped-files/Assets/PNG/environment/props/plant-small.png
+06_Objetos_e_decoracoes/Imagens/portao_01.png | 48x48 | warped-files/Assets/PNG/environment/props/gate-01.png
+06_Objetos_e_decoracoes/Imagens/portao_02.png | 48x48 | warped-files/Assets/PNG/environment/props/gate-02.png
+06_Objetos_e_decoracoes/Imagens/portao_03.png | 48x48 | warped-files/Assets/PNG/environment/props/gate-03.png
+07_Artes_e_interface/Conceitos/arte_conceitual.psd |  | warped-files/Assets/PSD/concepts.psd
+07_Artes_e_interface/Tela_de_titulo/Editaveis/tela_de_titulo.psd |  | warped-files/Assets/PSD/MISC/title-screen.psd
+08_Musicas/musica_fase_04.mp3 |  | warped-files/Assets/Sound/platformer_level04.mp3
+08_Musicas/musica_fase_04_em_loop.ogg |  | warped-files/Assets/Sound/platformer_level04_loop.ogg
+09_Licencas_e_documentos/licenca_publica.pdf |  | warped-files/public-license.pdf
+09_Licencas_e_documentos/mais_recursos.pdf |  | warped-files/looking-for-more.pdf
+10_Demonstracao_Phaser/assets/atlas/atlas-props.json |  | warped-files/Assets/Phaser Demo/assets/atlas/atlas-props.json
+10_Demonstracao_Phaser/assets/atlas/atlas-props.png | 366x57 | warped-files/Assets/Phaser Demo/assets/atlas/atlas-props.png
+10_Demonstracao_Phaser/assets/atlas/atlas-props.tps |  | warped-files/Assets/Phaser Demo/assets/atlas/atlas-props.tps
+10_Demonstracao_Phaser/assets/atlas/atlas.json |  | warped-files/Assets/Phaser Demo/assets/atlas/atlas.json
+10_Demonstracao_Phaser/assets/atlas/atlas.png | 1510x248 | warped-files/Assets/Phaser Demo/assets/atlas/atlas.png
+10_Demonstracao_Phaser/assets/atlas/atlas.tps |  | warped-files/Assets/Phaser Demo/assets/atlas/atlas.tps
+10_Demonstracao_Phaser/assets/environment/background.png | 240x176 | warped-files/Assets/Phaser Demo/assets/environment/background.png
+10_Demonstracao_Phaser/assets/environment/middleground.png | 272x176 | warped-files/Assets/Phaser Demo/assets/environment/middleground.png
+10_Demonstracao_Phaser/assets/environment/tilesets.png | 384x192 | warped-files/Assets/Phaser Demo/assets/environment/tilesets.png
+10_Demonstracao_Phaser/assets/environment/walls.png | 160x128 | warped-files/Assets/Phaser Demo/assets/environment/walls.png
+10_Demonstracao_Phaser/assets/maps/map.json |  | warped-files/Assets/Phaser Demo/assets/maps/map.json
+10_Demonstracao_Phaser/assets/sound/platformer_level04_loop.ogg |  | warped-files/Assets/Phaser Demo/assets/sound/platformer_level04_loop.ogg
+10_Demonstracao_Phaser/assets/sprites/credits-text.png | 215x22 | warped-files/Assets/Phaser Demo/assets/sprites/credits-text.png
+10_Demonstracao_Phaser/assets/sprites/instructions.png | 141x79 | warped-files/Assets/Phaser Demo/assets/sprites/instructions.png
+10_Demonstracao_Phaser/assets/sprites/loading.png | 320x20 | warped-files/Assets/Phaser Demo/assets/sprites/loading.png
+10_Demonstracao_Phaser/assets/sprites/press-enter-text.png | 96x10 | warped-files/Assets/Phaser Demo/assets/sprites/press-enter-text.png
+10_Demonstracao_Phaser/assets/sprites/title-screen.png | 167x32 | warped-files/Assets/Phaser Demo/assets/sprites/title-screen.png
+10_Demonstracao_Phaser/game.js |  | warped-files/Assets/Phaser Demo/game.js
+10_Demonstracao_Phaser/index.html |  | warped-files/Assets/Phaser Demo/index.html
+10_Demonstracao_Phaser/phaser.min.js |  | warped-files/Assets/Phaser Demo/phaser.min.js

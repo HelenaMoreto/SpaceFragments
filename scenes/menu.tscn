@@ -1,0 +1,159 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/telas_v11.gd" id="script"]
+
+[ext_resource type="Theme" path="res://ui/tema_menu_v11.tres" id="theme"]
+
+[ext_resource type="Texture2D" path="res://sprites/menu/70030a9d-2e51-4541-8078-f07e35d064fc.png" id="Fundo"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_terra.tres" id="Terra"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_lua.tres" id="Lua"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_buraco.tres" id="Buraco"]
+
+[ext_resource type="Texture2D" path="res://sprites/menu/f8812c57-a37b-4d84-80d8-25d76852d6d0.png" id="Astronauta"]
+
+[ext_resource type="Texture2D" path="res://sprites/menu/3484b0b6-be4c-4d46-91a6-93ff91a8476f.png" id="Logo"]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("theme")
+script = ExtResource("script")
+modo = "menu"
+
+[node name="Fundo" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.00000
+anchor_top = 0.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+texture = ExtResource("Fundo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Terra" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.17000
+anchor_top = 0.54000
+anchor_right = 0.64000
+anchor_bottom = 1.25000
+mouse_filter = 2
+texture = ExtResource("Terra")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Lua" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.49000
+anchor_top = 0.04500
+anchor_right = 0.63000
+anchor_bottom = 0.26500
+mouse_filter = 2
+texture = ExtResource("Lua")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Buraco" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.77000
+anchor_top = -0.06000
+anchor_right = 1.04000
+anchor_bottom = 0.32000
+mouse_filter = 2
+texture = ExtResource("Buraco")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Astronauta" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = -0.03000
+anchor_top = 0.43000
+anchor_right = 0.35000
+anchor_bottom = 1.09000
+mouse_filter = 2
+texture = ExtResource("Astronauta")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Logo" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.06500
+anchor_top = 0.02500
+anchor_right = 0.61500
+anchor_bottom = 0.42500
+mouse_filter = 2
+texture = ExtResource("Logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Jogar" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.66500
+anchor_top = 0.34000
+anchor_right = 0.95500
+anchor_bottom = 0.43200
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "▶   JOGAR"
+
+[node name="Configuracoes" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.66500
+anchor_top = 0.45500
+anchor_right = 0.95500
+anchor_bottom = 0.54700
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "CONFIGURAÇÕES"
+
+[node name="Creditos" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.66500
+anchor_top = 0.57000
+anchor_right = 0.95500
+anchor_bottom = 0.66200
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "CRÉDITOS"
+
+[node name="Sair" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.66500
+anchor_top = 0.68500
+anchor_right = 0.95500
+anchor_bottom = 0.77700
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "SAIR"
+
+[node name="Versao" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.67000
+anchor_top = 0.90000
+anchor_right = 0.96000
+anchor_bottom = 0.94000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "SPACE FRAGMENTS  /  V.12"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[connection signal="pressed" from="Jogar" to="." method="_jogar"]
+
+[connection signal="pressed" from="Configuracoes" to="." method="_configurar"]
+
+[connection signal="pressed" from="Creditos" to="." method="_creditos"]
+
+[connection signal="pressed" from="Sair" to="." method="_sair"]

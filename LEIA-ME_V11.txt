@@ -1,0 +1,30 @@
+SPACE FRAGMENTS — VERSÃO 11
+
+Abra project.godot e pressione F5.
+
+EDIÇÃO VISUAL: scenes/menu.tscn, controles_v11.tscn, dificuldade_v10.tscn,
+introducao.tscn, historia_v9.tscn, kryon_v9.tscn, briefing_kryon_v9.tscn,
+game_over_v9.tscn e creditos_v11.tscn agora contêm os elementos de UI
+como Control, TextureRect, Label, Button, ColorRect e outros nós nativos.
+As animações dos planetas são recursos AnimatedTexture em ui/anim_*.tres.
+Scripts permanecem apenas para navegação, estado, transições, áudio e lógica.
+
+CONTROLES: Jogar -> Configurar controles -> Dificuldade -> Introdução.
+Padrão: A/D ou setas, Espaço para pular, S/seta baixo para abaixar,
+clique esquerdo para atirar, E para interagir. Mire com o cursor.
+Clique no botão de um comando e pressione uma tecla. O disparo também
+aceita os botões esquerdo e direito do mouse. Esc cancela a captura.
+Os controles e volume são salvos em user://controles_space_fragments.cfg.
+
+MAPA 2: quatro naves posicionadas no mapa, com patrulha, disparo dirigido,
+320 HP e 200 pontos por nave abatida. Edite os nós Inimigos/Nave1..4
+no mapa2.tscn. Velocidade de Bob: 260; impulso de salto: -560.
+Trilha espacial adicional: Warped Vehicles, Luis Zuno (@ansimuz).
+O pacote Evil Wizard 2 foi preservado em sprites/Versao_11/Extras,
+sem substituir o chefão aprovado. A fase jogável em Kryton ainda não existe.
+
+A base foi a versão 10 disponibilizada nesta conversa; o arquivo não
+continha as alterações locais de NPCs mencionadas. As quatro naves foram
+inseridas com os sprites já presentes. Validação estática, sem execução
+no Godot neste ambiente. Verifique as distâncias entre plataformas após
+reduzir o salto e o balanceamento dos novos inimigos.

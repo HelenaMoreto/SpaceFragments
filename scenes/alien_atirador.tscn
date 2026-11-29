@@ -1,0 +1,77 @@
+[gd_scene format=4]
+
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/alien_atirador_00.png" id="v10f0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/alien_atirador_01.png" id="v10f1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/alien_atirador_02.png" id="v10f2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/alien_atirador_03.png" id="v10f3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/alien_atirador_04.png" id="v10f4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/alien_atirador_05.png" id="v10f5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/alien_atirador_06.png" id="v10f6"]
+
+[ext_resource type="Script" path="res://scripts/ranged_enemy.gd" id="1"]
+[ext_resource type="AudioStream" path="res://sons/mortes_inimigos.tres" id="3"]
+
+[sub_resource type="SpriteFrames" id="Anim"]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("v10f0")}, {"duration": 1.0, "texture": ExtResource("v10f1")}, {"duration": 1.0, "texture": ExtResource("v10f2")}, {"duration": 1.0, "texture": ExtResource("v10f3")}, {"duration": 1.0, "texture": ExtResource("v10f4")}, {"duration": 1.0, "texture": ExtResource("v10f5")}, {"duration": 1.0, "texture": ExtResource("v10f6")}], "loop": 1, "name": &"walk", "speed": 8.0}]
+[sub_resource type="RectangleShape2D" id="Corpo"]
+size = Vector2(28, 22)
+[sub_resource type="RectangleShape2D" id="Contato"]
+size = Vector2(28, 22)
+[sub_resource type="StyleBoxFlat" id="VidaFundo"]
+bg_color = Color(0.12, 0.11, 0.18, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.03, 0.06, 0.1, 1)
+[sub_resource type="StyleBoxFlat" id="VidaCheia"]
+bg_color = Color(0.33, 0.94, 0.79, 1)
+
+[node name="AlienAtirador" type="CharacterBody2D"]
+script = ExtResource("1")
+velocidade = 22.0
+vida_maxima = 180
+distancia_patrulha = 36.0
+alcance_visao = 330.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+z_index = 2
+position = Vector2(0, -6)
+sprite_frames = SubResource("Anim")
+animation = &"walk"
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Corpo")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("Contato")
+
+[node name="SaidaTiro" type="Marker2D" parent="."]
+position = Vector2(14, -6)
+
+[node name="SomTiro" type="AudioStreamPlayer2D" parent="."]
+volume_db = -11.0
+stream = ExtResource("3")
+
+[node name="SomMorte" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3")
+volume_db = -11.0
+
+[node name="BarraVida" type="ProgressBar" parent="."]
+offset_left = -16.0
+offset_top = -28.0
+offset_right = 16.0
+offset_bottom = -23.0
+mouse_filter = 2
+z_index = 3
+theme_override_styles/background = SubResource("VidaFundo")
+theme_override_styles/fill = SubResource("VidaCheia")
+max_value = 100.0
+value = 100.0
+show_percentage = false

@@ -1,0 +1,119 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://scripts/navegacao.gd" id="1"]
+[ext_resource type="Texture2D" path="res://sprites/Recursos_Espaciais/04_Fundos/Espaco/Versao_azul/Camadas/fundo_azul_com_estrelas.png" id="2"]
+[ext_resource type="Theme" path="res://ui/tema_espacial.tres" id="3"]
+
+[node name="FimDemo" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3")
+script = ExtResource("1")
+proxima_cena = "res://scenes/mapa2.tscn"
+cena_anterior = "res://scenes/menu.tscn"
+
+[node name="FundoEspacial" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Sombra" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.01, 0.025, 0.045, 0.49)
+
+[node name="Centralizar" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Painel" type="PanelContainer" parent="Centralizar"]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Margem" type="MarginContainer" parent="Centralizar/Painel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 38
+theme_override_constants/margin_right = 38
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="Conteudo" type="VBoxContainer" parent="Centralizar/Painel/Margem"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="Identificacao" type="Label" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 15
+text = "TRANSMISSÃO RECEBIDA  /  FASE 02"
+theme_override_colors/font_color = Color(0.39, 0.88, 0.85, 1)
+horizontal_alignment = 1
+
+[node name="Titulo" type="Label" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 52
+text = "BASE\nALCANÇADA"
+theme_override_colors/font_color = Color(0.95, 0.99, 1, 1)
+horizontal_alignment = 1
+
+[node name="Subtitulo" type="Label" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+text = "Você encontrou uma base segura. Fim do teste da fase 02."
+theme_override_colors/font_color = Color(0.55, 0.73, 0.80, 1)
+horizontal_alignment = 1
+
+[node name="Divisor" type="HSeparator" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Entrar" type="Button" parent="Centralizar/Painel/Margem/Conteudo"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "TESTAR A FASE NOVAMENTE"
+
+[node name="Controles" type="Label" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 15
+text = "SPACE FRAGMENTS  /  CONTINUA..."
+theme_override_colors/font_color = Color(0.55, 0.73, 0.80, 1)
+horizontal_alignment = 1
+
+[node name="Voltar" type="Button" parent="Centralizar/Painel/Margem/Conteudo"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "VOLTAR AO MENU"
+
+[connection signal="pressed" from="Centralizar/Painel/Margem/Conteudo/Entrar" to="." method="_avancar"]
+
+[connection signal="pressed" from="Centralizar/Painel/Margem/Conteudo/Voltar" to="." method="_voltar"]

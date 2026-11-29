@@ -1,0 +1,146 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/telas_v11.gd" id="script"]
+
+[ext_resource type="Theme" path="res://ui/tema_menu_v11.tres" id="theme"]
+
+[ext_resource type="Texture2D" path="res://sprites/menu/70030a9d-2e51-4541-8078-f07e35d064fc.png" id="Fundo"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_buraco.tres" id="Buraco"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_terra.tres" id="Terra"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_marte.tres" id="Marte"]
+
+[node name="TelaFinal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("theme")
+script = ExtResource("script")
+modo = "kryon"
+
+[node name="Fundo" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.00000
+anchor_top = 0.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+texture = ExtResource("Fundo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Buraco" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = -0.04000
+anchor_top = 0.17000
+anchor_right = 0.49000
+anchor_bottom = 0.96000
+mouse_filter = 2
+texture = ExtResource("Buraco")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Terra" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.81000
+anchor_top = -0.03500
+anchor_right = 0.99000
+anchor_bottom = 0.24500
+mouse_filter = 2
+texture = ExtResource("Terra")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Marte" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.85000
+anchor_top = 0.77000
+anchor_right = 1.00000
+anchor_bottom = 1.01000
+mouse_filter = 2
+texture = ExtResource("Marte")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Sombra" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.00000
+anchor_top = 0.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+color = Color(0.015, 0.025, 0.08, 0.18)
+
+[node name="Titulo" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.40000
+anchor_top = 0.23000
+anchor_right = 0.96000
+anchor_bottom = 0.39000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 52
+theme_override_colors/font_color = Color(1, 0.60, 0.26, 1)
+text = "PLANETA KRYTON"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Identificacao" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.42000
+anchor_top = 0.12000
+anchor_right = 0.95000
+anchor_bottom = 0.20000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "FASE 02  /  DESTINO DESCONHECIDO"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Status" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.41000
+anchor_top = 0.45000
+anchor_right = 0.96000
+anchor_bottom = 0.58000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "A verdadeira missão começa agora."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Acao" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.50000
+anchor_top = 0.63000
+anchor_right = 0.87000
+anchor_bottom = 0.73000
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "INICIAR SEGUNDA FASE"
+
+[node name="Menu" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.55000
+anchor_top = 0.76000
+anchor_right = 0.82000
+anchor_bottom = 0.83500
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "MENU PRINCIPAL"
+
+[connection signal="pressed" from="Acao" to="." method="_kryton"]
+
+[connection signal="pressed" from="Menu" to="." method="_menu"]

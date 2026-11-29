@@ -1,0 +1,9 @@
+SPACE FRAGMENTS - VERSÃO 8
+Abra project.godot na mesma versão do Godot usada no projeto original (4.7).
+
+Mapa 1: BOB 250 px/s e pulo -450; cinco saltadores terrestres em patrulha e três polvos voadores, invulneráveis e sem disparos. Só os oito mechs contam para liberar a saída.
+Mapa 2: BOB 280 px/s e pulo -585 para manter a travessia. Sete inimigos novos a partir de Personagens_Space_Fragments, incluindo o Mago Maligno como chefão (1280 HP, 16 tiros de BOB, duas fases de ataque). Inimigos comuns têm 240 HP e disparam individualmente. A patrulha percorre as bases dos planetas; o olho voa. A saída só abre após derrotar o chefão. Checkpoints intermediário e antes da arena.
+Preservados os planetas, parallax, posições do mapa e todos os recursos originais. Foram acrescentadas pequenas plataformas de apoio nos vãos sem colisão e extensão da arena, usando o spritesheet existente; corrigidos raios e orientação das colisões de Saturno e limite da câmera. A entrada final foi recortada do portal laranja presente no PNG da raiz do ZIP (nenhuma imagem avulsa adicional foi recebida).
+Trilha original sintetizada Órbita Profunda, 72 segundos, em loop e volume baixo.
+A/D ou setas: movimento; Espaço: salto; F: tiro; E: entrar.
+Verificação: referências res:// e IDs de recursos conferidos estaticamente. O executável do Godot não está disponível no ambiente, por isso a jogabilidade não pôde ser testada no motor.

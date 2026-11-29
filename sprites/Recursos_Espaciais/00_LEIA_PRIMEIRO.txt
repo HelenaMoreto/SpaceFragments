@@ -1,0 +1,28 @@
+﻿RECURSOS ESPACIAIS - GUIA RAPIDO
+
+Pacotes originais: space_background_pack e Sideview Sci-Fi - Patreon Collection.
+O pacote Spaceship-shooter-gamekit nao foi incluido, conforme solicitado.
+
+01_Personagens: soldado espacial e detetive cyberpunk.
+02_Inimigos: alienigenas terrestre e voador, robo bipede, robo de combate e tanque (classificacao sugerida; podem ser aliados).
+03_Naves_e_veiculos: nave lateral, propulsor e animacoes.
+04_Fundos: espaco (versao azul e classica), e fundos de cada cenario.
+05_Cenarios_e_plataformas: blocos, pisos, estruturas, primeiro plano e demonstracoes dos mapas.
+06_Objetos_e_decoracoes: capsula, computadores, elevador, servidores e terminais.
+07_Efeitos: explosao, projetil e impacto na parede.
+08_Musicas: a mesma musica em OGG, MP3 e WAV.
+09_Licencas_e_documentos: documentos originais dos dois pacotes.
+
+ONDE COMECAR NO GODOT
+- Folhas_de_animacao: use AnimatedSprite2D > SpriteFrames > adicionar quadros de uma folha de sprites.
+- Quadros_separados: imagens individuais numeradas em ordem.
+- Demonstracoes_GIF / Demonstracao: exemplos visuais; nao sao os arquivos principais para importar.
+- Editaveis: arquivos PSD/Aseprite originais, para editar fora do Godot.
+- Camadas: fundos separados para Parallax.
+- Blocos_e_estruturas: imagens para construir mapas; confira o tamanho da grade, pois nao sao todas de 32 x 32.
+- Os fundos de cada cenario estao em 04_Fundos/Cenarios com o mesmo nome de 05_Cenarios_e_plataformas.
+- Os arquivos foram renomeados sem acentos e com sublinhados para facilitar o uso em caminhos no Godot.
+- Todas as imagens, animacoes, musicas e editaveis originais foram preservados sem conversao. Apenas os nomes/caminhos e as referencias do JSON da explosao foram atualizados.
+- Nao foram criadas animacoes ou quadros que nao existiam nos pacotes.
+- O indice CSV relaciona todos os arquivos aos caminhos originais.
+- Consulte as licencas originais antes de redistribuir os recursos.

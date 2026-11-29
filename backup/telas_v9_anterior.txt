@@ -1,0 +1,361 @@
+extends Control
+
+@export_enum("menu", "historia", "kryon", "game_over", "briefing", "dificuldade") var modo: String = "menu"
+const FUNDO = preload("res://sprites/menu/70030a9d-2e51-4541-8078-f07e35d064fc.png")
+const LOGO = preload("res://sprites/menu/3484b0b6-be4c-4d46-91a6-93ff91a8476f.png")
+const ASTRONAUTA = preload("res://sprites/menu/f8812c57-a37b-4d84-80d8-25d76852d6d0.png")
+const TERRA = preload("res://sprites/Versao_9/terra.png")
+const MARTE = preload("res://sprites/Versao_10/marte.png")
+const LUA = preload("res://sprites/Versao_9/lua.png")
+const BURACO = preload("res://sprites/Versao_9/buracoNegro.png")
+const KRYON = preload("res://sprites/Versao_9/pink.png")
+const GALAXIA = preload("res://sprites/Versao_9/galaxia.png")
+const IMAGENS = [preload("res://sprites/historiafinal/img1.png"), preload("res://sprites/historiafinal/img2.png"), preload("res://sprites/historiafinal/img3.png"), preload("res://sprites/historiafinal/img4.png"), preload("res://sprites/historiafinal/img5.png"), preload("res://sprites/historiafinal/img6.png")]
+const TITULOS = ["01 / UM NOVO SINAL", "02 / A ESCOLHA", "03 / A ARMADILHA", "04 / KRYON", "05 / A REVELAÇÃO", "06 / TRANSMISSÃO INTERCEPTADA"]
+const NARRACAO = [
+	"Depois de escapar da base invadida e atravessar o espaço, Bob finalmente encontra abrigo. Três astronautas o recebem. Pela primeira vez, voltar para casa parece possível.",
+	"Três portais ligam aquela estação a bases em planetas diferentes. Um deles promete levá-lo de volta à Terra. Bob não hesita.",
+	"A passagem para a Terra era uma miragem. O chão desaparece sob seus pés e uma força desconhecida o arrasta para um vórtice. Era uma armadilha.",
+	"Bob desperta em Kryon, um planeta de horizontes violetas. A estação ficou para trás. Agora, sozinho em território desconhecido, ele precisa sobreviver.",
+	"Enquanto isso, na estação, os três astronautas retiram os capacetes. Nunca foram humanos. A base que parecia segura fazia parte da emboscada.",
+	"Uma transmissão chega ao líder alienígena: 'O alvo chegou a Kryon. A operação foi concluída.' Do outro lado do holograma, a resposta é breve: 'Iniciem a próxima fase.'"
+]
+var animacoes: Array[AtlasTexture] = []
+var dimensoes: Array[int] = []
+var relogio: float = 0.0
+var ultimo_frame: int = -1
+var indice: int = 0
+var tempo_quadro: float = 0.0
+var transicao: bool = false
+var cena_imagem: TextureRect
+var titulo_cena: Label
+var narracao: Label
+var progresso: Label
+var cortina: ColorRect
+var musica_camadas: Array[AudioStreamPlayer] = []
+var painel: ColorRect
+var botao_avancar: Button
+
+func _ready() -> void:
+	if modo == "historia":
+		_historia()
+	else:
+		if not Musica.playing:
+			Musica.play()
+		_espaco(modo != "menu")
+		match modo:
+			"menu": _menu()
+			"dificuldade": _dificuldade()
+			"game_over": _game_over()
+			"kryon": _kryon()
+			"briefing": _briefing()
+
+func _pos(no: Control, x: float, y: float, w: float, h: float) -> void:
+	add_child(no)
+	no.anchor_left = x
+	no.anchor_top = y
+	no.anchor_right = x + w
+	no.anchor_bottom = y + h
+	no.offset_left = 0
+	no.offset_top = 0
+	no.offset_right = 0
+	no.offset_bottom = 0
+
+func _imagem(tex: Texture2D, x: float, y: float, w: float, h: float, cover: bool = false) -> TextureRect:
+	var n := TextureRect.new()
+	n.texture = tex
+	n.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	n.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED if cover else TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	n.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_pos(n, x, y, w, h)
+	return n
+
+func _planeta(tex: Texture2D, lado: int, x: float, y: float, w: float, h: float) -> void:
+	var atlas := AtlasTexture.new()
+	atlas.atlas = tex
+	atlas.region = Rect2(0, 0, lado, lado)
+	atlas.filter_clip = true
+	animacoes.append(atlas)
+	dimensoes.append(lado)
+	var n := _imagem(atlas, x, y, w, h)
+	n.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+
+func _retangulo(cor: Color, x: float, y: float, w: float, h: float) -> ColorRect:
+	var n := ColorRect.new()
+	n.color = cor
+	n.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_pos(n, x, y, w, h)
+	return n
+
+func _texto(txt: String, tamanho: int, x: float, y: float, w: float, h: float, cor: Color = Color("d8f5ff"), centro: bool = false) -> Label:
+	var l := Label.new()
+	l.text = txt
+	l.add_theme_font_size_override("font_size", tamanho)
+	l.add_theme_color_override("font_color", cor)
+	l.add_theme_color_override("font_shadow_color", Color(0.01, 0.03, 0.09, 0.9))
+	l.add_theme_constant_override("shadow_offset_x", 1)
+	l.add_theme_constant_override("shadow_offset_y", 2)
+	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER if centro else HORIZONTAL_ALIGNMENT_LEFT
+	l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_pos(l, x, y, w, h)
+	return l
+
+func _estilo(cor: Color, borda: Color, espessura: int) -> StyleBoxFlat:
+	var estilo := StyleBoxFlat.new()
+	estilo.bg_color = cor
+	estilo.set_border_width_all(espessura)
+	estilo.border_color = borda
+	estilo.set_corner_radius_all(9)
+	estilo.content_margin_left = 16
+	estilo.content_margin_right = 16
+	return estilo
+
+func _botao(txt: String, x: float, y: float, w: float, h: float, acao: Callable, destaque: bool = false) -> Button:
+	var b := Button.new()
+	b.text = txt
+	b.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	b.add_theme_font_size_override("font_size", 22)
+	b.add_theme_color_override("font_color", Color("a7ecf8"))
+	b.add_theme_color_override("font_hover_color", Color.WHITE)
+	b.add_theme_stylebox_override("normal", _estilo(Color(0.015, 0.09, 0.15, 0.94), Color("55ecff") if destaque else Color("208d9c"), 2 if destaque else 1))
+	b.add_theme_stylebox_override("hover", _estilo(Color(0.03, 0.24, 0.30, 0.98), Color("7af9ff"), 2))
+	b.add_theme_stylebox_override("pressed", _estilo(Color(0.04, 0.35, 0.39, 1), Color("c0ffff"), 2))
+	b.add_theme_stylebox_override("focus", _estilo(Color.TRANSPARENT, Color("b2faff"), 2))
+	_pos(b, x, y, w, h)
+	b.pressed.connect(acao)
+	return b
+
+func _espaco(tela_final: bool) -> void:
+	_imagem(FUNDO, 0, 0, 1, 1, true)
+	if modo == "game_over":
+		_planeta(BURACO, 200, -0.08, 0.14, 0.58, 0.90)
+		_planeta(TERRA, 100, 0.83, -0.06, 0.18, 0.32)
+		_planeta(MARTE, 100, 0.86, 0.76, 0.16, 0.28)
+		_retangulo(Color(0.015, 0.025, 0.08, 0.20), 0, 0, 1, 1)
+	elif modo == "dificuldade":
+		_planeta(TERRA, 100, -0.12, 0.48, 0.37, 0.65)
+		_planeta(BURACO, 200, 0.81, -0.14, 0.25, 0.42)
+		_planeta(MARTE, 100, 0.82, 0.75, 0.16, 0.25)
+		_retangulo(Color(0.012, 0.025, 0.06, 0.50), 0, 0, 1, 1)
+	elif tela_final:
+		_planeta(KRYON, 300, -0.10, 0.22, 0.60, 0.90)
+		_planeta(GALAXIA, 100, 0.72, -0.06, 0.34, 0.42)
+		_planeta(LUA, 100, 0.79, 0.62, 0.14, 0.23)
+		_retangulo(Color(0.015, 0.025, 0.08, 0.28), 0, 0, 1, 1)
+	else:
+		_planeta(TERRA, 100, 0.17, 0.54, 0.47, 0.71)
+		_planeta(LUA, 100, 0.48, 0.43, 0.12, 0.21)
+		_planeta(BURACO, 200, 0.77, -0.06, 0.27, 0.38)
+		_imagem(ASTRONAUTA, -0.03, 0.43, 0.38, 0.66)
+		_imagem(LOGO, 0.065, 0.025, 0.55, 0.40)
+
+func _menu() -> void:
+	var jogar := _botao("▶   JOGAR", 0.665, 0.34, 0.29, 0.10, _jogar, true)
+	_botao("CONFIGURAÇÕES", 0.665, 0.465, 0.29, 0.092, _configuracoes)
+	_botao("CRÉDITOS", 0.665, 0.58, 0.29, 0.092, _creditos)
+	_botao("SAIR", 0.665, 0.695, 0.29, 0.092, func(): get_tree().quit())
+	_texto("SPACE FRAGMENTS  /  V.10", 12, 0.67, 0.90, 0.29, 0.04, Color("79b9ce"), true)
+	jogar.grab_focus()
+
+func _jogar() -> void:
+	get_tree().change_scene_to_file("res://scenes/dificuldade_v10.tscn")
+
+func _iniciar_modo(nivel: int) -> void:
+	Partida.iniciar(nivel)
+	get_tree().change_scene_to_file("res://scenes/introducao.tscn")
+
+func _dificuldade() -> void:
+	_texto("SPACE FRAGMENTS  /  PREPARAÇÃO DA MISSÃO", 15, 0.12, 0.08, 0.76, 0.06, Color("83e5f8"), true)
+	_texto("ESCOLHA A DIFICULDADE", 40, 0.09, 0.14, 0.82, 0.13, Color("eefbff"), true)
+	_texto("A missão é a mesma. O que muda é a sua margem para errar.", 19, 0.10, 0.28, 0.80, 0.07, Color("b4dce8"), true)
+	var nomes := ["FÁCIL", "MÉDIO", "DIFÍCIL"]
+	var descricoes := ["Vida regenera automaticamente.\nSem Game Over: ao zerar, retorne ao checkpoint.", "Cinco vidas por mapa.\nAo entrar no mapa 2, recupere todas.", "Cinco vidas para os dois mapas.\nSem regeneração nem recarga na passagem."]
+	var cores := [Color("74e4b5"), Color("72dcef"), Color("ffad65")]
+	var primeiro: Button
+	for i in range(3):
+		var x := 0.10 + 0.27 * i
+		_retangulo(Color(0.02, 0.075, 0.12, 0.94), x, 0.40, 0.25, 0.36)
+		_retangulo(cores[i], x, 0.40, 0.25, 0.006)
+		_texto(nomes[i], 27, x + 0.015, 0.42, 0.22, 0.075, cores[i], true)
+		_texto(descricoes[i], 17, x + 0.017, 0.51, 0.216, 0.135, Color("d8f5ff"), true)
+		var b := _botao("SELECIONAR", x + 0.025, 0.67, 0.20, 0.065, _iniciar_modo.bind(i), i == 1)
+		b.add_theme_font_size_override("font_size", 17)
+		if i == 1:
+			primeiro = b
+	_botao("VOLTAR", 0.40, 0.84, 0.20, 0.08, _voltar_menu)
+	primeiro.grab_focus()
+
+func _modal(titulo: String, conteudo: String, configurar: bool) -> void:
+	if is_instance_valid(painel):
+		return
+	painel = _retangulo(Color(0.01, 0.025, 0.07, 0.96), 0.20, 0.14, 0.60, 0.72)
+	painel.mouse_filter = Control.MOUSE_FILTER_STOP
+	# Filhos do painel são dimensionados usando coordenadas relativas ao próprio painel.
+	var heading := Label.new()
+	heading.text = titulo
+	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	heading.add_theme_font_size_override("font_size", 30)
+	heading.add_theme_color_override("font_color", Color("79f4fa"))
+	painel.add_child(heading)
+	heading.anchor_left = 0.05
+	heading.anchor_right = 0.95
+	heading.anchor_top = 0.08
+	heading.anchor_bottom = 0.21
+	var body := Label.new()
+	body.text = conteudo
+	body.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	body.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	body.add_theme_font_size_override("font_size", 20)
+	painel.add_child(body)
+	body.anchor_left = 0.08
+	body.anchor_right = 0.92
+	body.anchor_top = 0.25
+	body.anchor_bottom = 0.66
+	if configurar:
+		var volume := HSlider.new()
+		volume.min_value = 0.0
+		volume.max_value = 1.0
+		volume.step = 0.05
+		volume.value = Partida.volume
+		painel.add_child(volume)
+		volume.anchor_left = 0.25
+		volume.anchor_right = 0.75
+		volume.anchor_top = 0.64
+		volume.anchor_bottom = 0.71
+		volume.value_changed.connect(Partida.ajustar_volume)
+	var voltar := Button.new()
+	voltar.text = "VOLTAR"
+	voltar.add_theme_stylebox_override("normal", _estilo(Color("123748"), Color("53daeb"), 1))
+	painel.add_child(voltar)
+	voltar.anchor_left = 0.26
+	voltar.anchor_right = 0.74
+	voltar.anchor_top = 0.80
+	voltar.anchor_bottom = 0.93
+	voltar.pressed.connect(func():
+		painel.queue_free()
+		painel = null
+	)
+	voltar.grab_focus()
+
+func _configuracoes() -> void:
+	_modal("CONFIGURAÇÕES", "A / D ou setas: mover\nEspaço: pular e salto na parede\nF: atirar   •   S ou ↓: abaixar\nE: interagir\n\nVolume geral", true)
+
+func _creditos() -> void:
+	_modal("CRÉDITOS", "SPACE FRAGMENTS\nUma aventura espacial\n\nEquipe CyberScript\n\nArte e recursos do projeto original\nVersão 10", false)
+
+func _game_over() -> void:
+	_texto("SINAL PERDIDO", 55, 0.40, 0.20, 0.56, 0.14, Color("ff9a42"), true)
+	_texto("As cinco vidas acabaram.\n%s  •  PONTUAÇÃO FINAL  %06d" % [Partida.nome_dificuldade(), Partida.pontos], 23, 0.43, 0.37, 0.50, 0.17, Color("d8f5ff"), true)
+	var b := _botao("NOVA PARTIDA", 0.52, 0.60, 0.32, 0.10, _jogar, true)
+	_botao("MENU PRINCIPAL", 0.52, 0.73, 0.32, 0.10, _voltar_menu)
+	b.grab_focus()
+
+func _kryon() -> void:
+	_texto("FASE 02  /  DESTINO DESCONHECIDO", 16, 0.42, 0.15, 0.53, 0.08, Color("9deaf5"), true)
+	_texto("PLANETA KRYON", 52, 0.40, 0.28, 0.56, 0.16, Color("e1cdff"), true)
+	_texto("A verdadeira missão começa agora.\nVIDAS  %d/5     •     PONTOS  %06d" % [Partida.vidas, Partida.pontos], 20, 0.41, 0.45, 0.55, 0.13, Color("d8f5ff"), true)
+	var b := _botao("INICIAR SEGUNDA FASE", 0.50, 0.63, 0.37, 0.10, func(): get_tree().change_scene_to_file("res://scenes/briefing_kryon_v9.tscn"), true)
+	_botao("MENU PRINCIPAL", 0.55, 0.76, 0.27, 0.075, _voltar_menu)
+	b.grab_focus()
+
+func _briefing() -> void:
+	_texto("KRYON  /  FASE 02", 44, 0.41, 0.22, 0.55, 0.15, Color("e1cdff"), true)
+	_texto("Missão seguinte: sobreviver à emboscada e encontrar uma rota de fuga.\n\nCONTINUA...\nA próxima fase jogável será construída em uma versão futura.", 22, 0.40, 0.40, 0.55, 0.26, Color("d8f5ff"), true)
+	_botao("MENU PRINCIPAL", 0.52, 0.76, 0.32, 0.10, _voltar_menu).grab_focus()
+
+func _voltar_menu() -> void:
+	get_tree().change_scene_to_file("res://scenes/menu.tscn")
+
+func _historia() -> void:
+	Musica.stop()
+	cena_imagem = _imagem(IMAGENS[0], 0, 0, 1, 1, true)
+	_retangulo(Color(0.01, 0.018, 0.06, 0.88), 0, 0.70, 1, 0.30)
+	_retangulo(Color("4cbfd4"), 0.045, 0.72, 0.05, 0.005)
+	titulo_cena = _texto("", 17, 0.045, 0.73, 0.78, 0.045, Color("83e5f8"))
+	narracao = _texto("", 22, 0.045, 0.78, 0.88, 0.11)
+	progresso = _texto("", 14, 0.045, 0.93, 0.21, 0.045, Color("91adce"))
+	_botao("PULAR", 0.68, 0.92, 0.105, 0.055, _fim_historia)
+	botao_avancar = _botao("AVANÇAR  ›", 0.80, 0.92, 0.155, 0.055, _avancar_historia, true)
+	botao_avancar.add_theme_font_size_override("font_size", 17)
+	cortina = _retangulo(Color.BLACK, 0, 0, 1, 1)
+	for caminho in ["res://sons/cinema_v9_1.ogg", "res://sons/cinema_v9_2.ogg", "res://sons/cinema_v9_3.ogg"]:
+		var som := AudioStreamPlayer.new()
+		var trilha := load(caminho) as AudioStreamOggVorbis
+		trilha.loop = true
+		som.stream = trilha
+		som.volume_db = -60.0
+		add_child(som)
+		musica_camadas.append(som)
+		som.play()
+	_mostrar_quadro()
+	botao_avancar.grab_focus()
+
+func _mostrar_quadro() -> void:
+	transicao = true
+	tempo_quadro = 0.0
+	cena_imagem.texture = IMAGENS[indice]
+	titulo_cena.text = TITULOS[indice]
+	narracao.text = NARRACAO[indice]
+	narracao.visible_characters = 0
+	progresso.text = "%02d / 06   •   ESPAÇO" % (indice + 1)
+	botao_avancar.text = "CONTINUAR  ›" if indice == 5 else "AVANÇAR  ›"
+	var mix: Array = [[-16.0, -55.0, -60.0], [-14.0, -35.0, -60.0], [-13.0, -18.0, -28.0], [-14.0, -15.0, -32.0], [-12.0, -13.0, -17.0], [-10.0, -11.0, -10.0]]
+	for i in range(musica_camadas.size()):
+		create_tween().tween_property(musica_camadas[i], "volume_db", mix[indice][i], 1.2)
+	var tween := create_tween()
+	tween.tween_property(cortina, "modulate:a", 0.0, 0.65)
+	await tween.finished
+	transicao = false
+
+func _avancar_historia() -> void:
+	if transicao:
+		return
+	if narracao.visible_characters != -1 and narracao.visible_characters < narracao.text.length():
+		narracao.visible_characters = -1
+		tempo_quadro = maxf(tempo_quadro, 4.0)
+		return
+	if indice == IMAGENS.size() - 1:
+		_fim_historia()
+		return
+	transicao = true
+	var tween := create_tween()
+	tween.tween_property(cortina, "modulate:a", 1.0, 0.48)
+	await tween.finished
+	indice += 1
+	_mostrar_quadro()
+
+func _fim_historia() -> void:
+	if transicao:
+		return
+	transicao = true
+	var tween := create_tween().set_parallel(true)
+	tween.tween_property(cortina, "modulate:a", 1.0, 0.70)
+	for som in musica_camadas:
+		tween.tween_property(som, "volume_db", -60.0, 0.70)
+	await tween.finished
+	get_tree().change_scene_to_file("res://scenes/kryon_v9.tscn")
+
+func _process(delta: float) -> void:
+	relogio += delta
+	var frame := int(relogio / 0.17) % 60
+	if frame != ultimo_frame:
+		ultimo_frame = frame
+		for i in range(animacoes.size()):
+			var lado := dimensoes[i]
+			animacoes[i].region = Rect2((frame % 10) * lado, floori(float(frame) / 10.0) * lado, lado, lado)
+	if modo == "historia" and not transicao:
+		tempo_quadro += delta
+		if narracao.visible_characters != -1:
+			narracao.visible_characters = mini(narracao.text.length(), int(tempo_quadro * 48.0))
+		if tempo_quadro > 11.5:
+			_avancar_historia()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if modo == "historia" and event is InputEventKey and event.pressed and not event.echo:
+		if event.physical_keycode == KEY_SPACE or event.physical_keycode == KEY_RIGHT:
+			_avancar_historia()
+			get_viewport().set_input_as_handled()
+		elif event.physical_keycode == KEY_ESCAPE:
+			_fim_historia()

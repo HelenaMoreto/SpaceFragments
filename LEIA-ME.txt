@@ -1,0 +1,9 @@
+SPACE 6
+
+Versao com a fase 2 refeita para ficar mais dificil e mais divertida:
+- sem checkpoint
+- plataforma vertical
+- wall jump
+- inimigos com barra de vida e tiro
+- HUD simplificada
+- nova trilha

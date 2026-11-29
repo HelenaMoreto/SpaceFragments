@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_esqueleto_00.png" id="v10f0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_esqueleto_01.png" id="v10f1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_esqueleto_02.png" id="v10f2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_esqueleto_03.png" id="v10f3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_esqueleto_04.png" id="v10f4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_esqueleto_05.png" id="v10f5"]
+
+[ext_resource type="Script" path="res://scripts/inimigo_orbital_v8.gd" id="script"]
+[ext_resource type="AudioStream" path="res://sons/tiros.tres" id="som"]
+[ext_resource type="AudioStream" path="res://sons/mortes_inimigos.tres" id="morte"]
+
+[sub_resource type="SpriteFrames" id="anim"]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("v10f0")}, {"duration": 1.0, "texture": ExtResource("v10f1")}, {"duration": 1.0, "texture": ExtResource("v10f2")}, {"duration": 1.0, "texture": ExtResource("v10f1")}], "loop": true, "name": &"walk", "speed": 5.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("v10f0")}, {"duration": 1.0, "texture": ExtResource("v10f1")}, {"duration": 1.0, "texture": ExtResource("v10f2")}, {"duration": 1.0, "texture": ExtResource("v10f3")}, {"duration": 1.0, "texture": ExtResource("v10f4")}, {"duration": 1.0, "texture": ExtResource("v10f5")}], "loop": false, "name": &"attack", "speed": 12.0}]
+
+[sub_resource type="RectangleShape2D" id="body"]
+size = Vector2(25, 32)
+
+[sub_resource type="RectangleShape2D" id="touch"]
+size = Vector2(29, 36)
+
+[sub_resource type="StyleBoxFlat" id="bg"]
+bg_color = Color(0.06, 0.08, 0.15, 0.85)
+
+[sub_resource type="StyleBoxFlat" id="fill"]
+bg_color = Color(0.26, 0.88, 0.72, 1)
+
+[node name="Esqueleto" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 0
+texture_filter = 1
+script = ExtResource("script")
+chefao = false
+vida_maxima = 240
+altura_corpo = 16.0
+voador = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+z_index = 2
+position = Vector2(0, -10.0)
+scale = Vector2(1.0, 1.0)
+sprite_frames = SubResource("anim")
+animation = &"walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("body")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("touch")
+
+[node name="BarraVida" type="ProgressBar" parent="."]
+offset_left = -18.0
+offset_right = 18.0
+offset_top = -28.0
+offset_bottom = -24.0
+mouse_filter = 2
+z_index = 3
+theme_override_styles/background = SubResource("bg")
+theme_override_styles/fill = SubResource("fill")
+show_percentage = false
+
+[node name="SomTiro" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("som")
+volume_db = -17.0
+
+[node name="SomMorte" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("morte")
+volume_db = -13.0

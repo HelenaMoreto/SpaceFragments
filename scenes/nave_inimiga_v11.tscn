@@ -1,0 +1,52 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/nave_inimiga_v11.gd" id="1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_11/naves/nave_1.png" id="2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_11/naves/nave_2.png" id="3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_11/naves/nave_3.png" id="4"]
+
+[ext_resource type="AudioStream" path="res://sons/tiro.wav" id="5"]
+
+[sub_resource type="SpriteFrames" id="Frames"]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("2")}, {"duration": 1.0, "texture": ExtResource("3")}, {"duration": 1.0, "texture": ExtResource("4")}], "loop": true, "name": &"voar", "speed": 9.0}]
+
+[sub_resource type="RectangleShape2D" id="Corpo"]
+size = Vector2(62, 35)
+
+[sub_resource type="StyleBoxFlat" id="BarraFundo"]
+bg_color = Color(0.035, 0.05, 0.09, 0.92)
+
+[sub_resource type="StyleBoxFlat" id="BarraPreenchimento"]
+bg_color = Color(1, 0.53, 0.16, 1)
+
+[node name="NaveInimiga" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(0.72, 0.72)
+sprite_frames = SubResource("Frames")
+animation = &"voar"
+autoplay = "voar"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Corpo")
+
+[node name="BarraVida" type="ProgressBar" parent="."]
+offset_left = -30.0
+offset_top = -34.0
+offset_right = 30.0
+offset_bottom = -29.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("BarraFundo")
+theme_override_styles/fill = SubResource("BarraPreenchimento")
+max_value = 320.0
+value = 320.0
+show_percentage = false
+
+[node name="SomTiro" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5")
+volume_db = -18.0
+max_distance = 550.0

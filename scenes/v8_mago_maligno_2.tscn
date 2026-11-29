@@ -1,0 +1,163 @@
+[gd_scene format=4]
+
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/walk_00.png" id="w_walk_0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/walk_01.png" id="w_walk_1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/walk_02.png" id="w_walk_2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/walk_03.png" id="w_walk_3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/walk_04.png" id="w_walk_4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/walk_05.png" id="w_walk_5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/walk_06.png" id="w_walk_6"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/walk_07.png" id="w_walk_7"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack_00.png" id="w_attack_0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack_01.png" id="w_attack_1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack_02.png" id="w_attack_2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack_03.png" id="w_attack_3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack_04.png" id="w_attack_4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack_05.png" id="w_attack_5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack_06.png" id="w_attack_6"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack_07.png" id="w_attack_7"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack2_00.png" id="w_attack2_0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack2_01.png" id="w_attack2_1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack2_02.png" id="w_attack2_2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack2_03.png" id="w_attack2_3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack2_04.png" id="w_attack2_4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack2_05.png" id="w_attack2_5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack2_06.png" id="w_attack2_6"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/attack2_07.png" id="w_attack2_7"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/death_00.png" id="w_death_0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/death_01.png" id="w_death_1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/death_02.png" id="w_death_2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/death_03.png" id="w_death_3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/death_04.png" id="w_death_4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/death_05.png" id="w_death_5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/death_06.png" id="w_death_6"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/idle_00.png" id="w_idle_0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/idle_01.png" id="w_idle_1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/idle_02.png" id="w_idle_2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/idle_03.png" id="w_idle_3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/idle_04.png" id="w_idle_4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/idle_05.png" id="w_idle_5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/idle_06.png" id="w_idle_6"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/idle_07.png" id="w_idle_7"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/hit_00.png" id="w_hit_0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/hit_01.png" id="w_hit_1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/hit_02.png" id="w_hit_2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/jump_00.png" id="w_jump_0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/jump_01.png" id="w_jump_1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/fall_00.png" id="w_fall_0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Evil_Wizard_2/Quadros/fall_01.png" id="w_fall_1"]
+
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_00.png" id="v10f0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_01.png" id="v10f1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_02.png" id="v10f2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_03.png" id="v10f3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_04.png" id="v10f4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_05.png" id="v10f5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_06.png" id="v10f6"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_07.png" id="v10f7"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_08.png" id="v10f8"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_09.png" id="v10f9"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_10.png" id="v10f10"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_11.png" id="v10f11"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_12.png" id="v10f12"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_13.png" id="v10f13"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_14.png" id="v10f14"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_15.png" id="v10f15"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_16.png" id="v10f16"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_17.png" id="v10f17"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_18.png" id="v10f18"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_19.png" id="v10f19"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_20.png" id="v10f20"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_21.png" id="v10f21"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_22.png" id="v10f22"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_23.png" id="v10f23"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_24.png" id="v10f24"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_25.png" id="v10f25"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_26.png" id="v10f26"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_27.png" id="v10f27"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_28.png" id="v10f28"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_29.png" id="v10f29"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_30.png" id="v10f30"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_31.png" id="v10f31"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_32.png" id="v10f32"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_33.png" id="v10f33"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_34.png" id="v10f34"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_35.png" id="v10f35"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_36.png" id="v10f36"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_37.png" id="v10f37"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/v8_mago_maligno_2_38.png" id="v10f38"]
+[ext_resource type="Script" path="res://scripts/inimigo_orbital_v8.gd" id="script"]
+
+[ext_resource type="AudioStream" path="res://sons/tiros.tres" id="som"]
+
+[ext_resource type="AudioStream" path="res://sons/mortes_inimigos.tres" id="morte"]
+
+[sub_resource type="SpriteFrames" id="anim"]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("w_walk_0")}, {"duration": 1.0, "texture": ExtResource("w_walk_1")}, {"duration": 1.0, "texture": ExtResource("w_walk_2")}, {"duration": 1.0, "texture": ExtResource("w_walk_3")}, {"duration": 1.0, "texture": ExtResource("w_walk_4")}, {"duration": 1.0, "texture": ExtResource("w_walk_5")}, {"duration": 1.0, "texture": ExtResource("w_walk_6")}, {"duration": 1.0, "texture": ExtResource("w_walk_7")}], "loop": true, "name": &"walk", "speed": 9.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("w_attack_0")}, {"duration": 1.0, "texture": ExtResource("w_attack_1")}, {"duration": 1.0, "texture": ExtResource("w_attack_2")}, {"duration": 1.0, "texture": ExtResource("w_attack_3")}, {"duration": 1.0, "texture": ExtResource("w_attack_4")}, {"duration": 1.0, "texture": ExtResource("w_attack_5")}, {"duration": 1.0, "texture": ExtResource("w_attack_6")}, {"duration": 1.0, "texture": ExtResource("w_attack_7")}], "loop": false, "name": &"attack", "speed": 19.05},
+{"frames": [{"duration": 1.0, "texture": ExtResource("w_attack2_0")}, {"duration": 1.0, "texture": ExtResource("w_attack2_1")}, {"duration": 1.0, "texture": ExtResource("w_attack2_2")}, {"duration": 1.0, "texture": ExtResource("w_attack2_3")}, {"duration": 1.0, "texture": ExtResource("w_attack2_4")}, {"duration": 1.0, "texture": ExtResource("w_attack2_5")}, {"duration": 1.0, "texture": ExtResource("w_attack2_6")}, {"duration": 1.0, "texture": ExtResource("w_attack2_7")}], "loop": false, "name": &"attack2", "speed": 12.5},
+{"frames": [{"duration": 1.0, "texture": ExtResource("w_death_0")}, {"duration": 1.0, "texture": ExtResource("w_death_1")}, {"duration": 1.0, "texture": ExtResource("w_death_2")}, {"duration": 1.0, "texture": ExtResource("w_death_3")}, {"duration": 1.0, "texture": ExtResource("w_death_4")}, {"duration": 1.0, "texture": ExtResource("w_death_5")}, {"duration": 1.0, "texture": ExtResource("w_death_6")}], "loop": false, "name": &"death", "speed": 9.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("w_idle_0")}, {"duration": 1.0, "texture": ExtResource("w_idle_1")}, {"duration": 1.0, "texture": ExtResource("w_idle_2")}, {"duration": 1.0, "texture": ExtResource("w_idle_3")}, {"duration": 1.0, "texture": ExtResource("w_idle_4")}, {"duration": 1.0, "texture": ExtResource("w_idle_5")}, {"duration": 1.0, "texture": ExtResource("w_idle_6")}, {"duration": 1.0, "texture": ExtResource("w_idle_7")}], "loop": true, "name": &"idle", "speed": 9.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("w_hit_0")}, {"duration": 1.0, "texture": ExtResource("w_hit_1")}, {"duration": 1.0, "texture": ExtResource("w_hit_2")}], "loop": false, "name": &"hit", "speed": 12.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("w_jump_0")}, {"duration": 1.0, "texture": ExtResource("w_jump_1")}], "loop": false, "name": &"jump", "speed": 9.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("w_fall_0")}, {"duration": 1.0, "texture": ExtResource("w_fall_1")}], "loop": true, "name": &"fall", "speed": 9.0}]
+
+[sub_resource type="RectangleShape2D" id="body"]
+size = Vector2(29, 54)
+
+[sub_resource type="RectangleShape2D" id="touch"]
+size = Vector2(35, 58)
+
+[sub_resource type="StyleBoxFlat" id="bg"]
+bg_color = Color(0.06, 0.08, 0.15, 0.85)
+
+[sub_resource type="StyleBoxFlat" id="fill"]
+bg_color = Color(0.82, 0.33, 0.85, 1)
+
+[node name="Mago_maligno_2" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 0
+texture_filter = 1
+script = ExtResource("script")
+chefao = true
+vida_maxima = 3200
+altura_corpo = 26.0
+voador = false
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+z_index = 2
+position = Vector2(0, 26)
+scale = Vector2(0.78, 0.78)
+offset = Vector2(0, -42)
+sprite_frames = SubResource("anim")
+animation = &"walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("body")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("touch")
+
+[node name="BarraVida" type="ProgressBar" parent="."]
+offset_left = -42.0
+offset_right = 42.0
+offset_top = -67.0
+offset_bottom = -61.0
+mouse_filter = 2
+z_index = 3
+theme_override_styles/background = SubResource("bg")
+theme_override_styles/fill = SubResource("fill")
+show_percentage = false
+
+[node name="SomTiro" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("som")
+volume_db = -17.0
+
+[node name="SomMorte" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("morte")
+volume_db = -13.0

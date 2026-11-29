@@ -1,0 +1,16 @@
+SPACE FRAGMENTS — VERSÃO 10
+
+Abra project.godot no Godot e pressione F5.
+
+Jogar abre a seleção de dificuldade.
+Fácil: regenera um coração a cada 3 segundos enquanto ferido. Se zerar, retorna ao checkpoint com 5 corações, sem Game Over e sem perder os pontos.
+Médio: 5 vidas no mapa 1 e 5 novas vidas ao entrar no mapa 2.
+Difícil: 5 vidas para toda a partida.
+Pontuação permanece entre mapas em todos os modos. No médio/difícil, Game Over permite iniciar uma nova partida.
+
+Game Over: título laranja, buraco negro, Terra e Marte animados.
+Menu: logo original da pasta sprites/menu (Space Horizon), sem alteração.
+Sprites: 135 quadros isolados, filtro nearest e ordem de desenho ajustada. Renderizador GL Compatibility em vez de D3D12 para reduzir riscos de artefatos gráficos.
+Mapas e história da versão 9 preservados.
+
+Validação: caminhos e referências verificadas estaticamente. O executável Godot não estava disponível para teste de execução; confirmar no editor se as marcas visuais desapareceram.

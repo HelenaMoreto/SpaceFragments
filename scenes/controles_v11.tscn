@@ -1,0 +1,293 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/configurar_v11.gd" id="script"]
+
+[ext_resource type="Theme" path="res://ui/tema_menu_v11.tres" id="theme"]
+
+[ext_resource type="Texture2D" path="res://sprites/menu/70030a9d-2e51-4541-8078-f07e35d064fc.png" id="Fundo"]
+
+[node name="Controles" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("theme")
+script = ExtResource("script")
+
+[node name="Fundo" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.00000
+anchor_top = 0.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+texture = ExtResource("Fundo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Sombra" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.00000
+anchor_top = 0.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+color = Color(0.01, 0.02, 0.05, 0.48)
+
+[node name="Painel" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.20000
+anchor_top = 0.05500
+anchor_right = 0.80000
+anchor_bottom = 0.94500
+mouse_filter = 2
+color = Color(0.022, 0.065, 0.105, 0.97)
+
+[node name="Titulo" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.24000
+anchor_top = 0.08000
+anchor_right = 0.76000
+anchor_bottom = 0.15500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(0.45, 0.90, 0.96, 1)
+text = "CONFIGURE SEUS CONTROLES"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Instrucao" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.24000
+anchor_top = 0.16000
+anchor_right = 0.76000
+anchor_bottom = 0.21500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Clique em um comando e pressione a tecla desejada."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label_esquerda" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.26000
+anchor_top = 0.23500
+anchor_right = 0.55000
+anchor_bottom = 0.29000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Mover para esquerda"
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="esquerda" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.55000
+anchor_top = 0.23500
+anchor_right = 0.74000
+anchor_bottom = 0.29300
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "..."
+
+[node name="Label_direita" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.26000
+anchor_top = 0.31000
+anchor_right = 0.55000
+anchor_bottom = 0.36500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Mover para direita"
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="direita" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.55000
+anchor_top = 0.31000
+anchor_right = 0.74000
+anchor_bottom = 0.36800
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "..."
+
+[node name="Label_pular" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.26000
+anchor_top = 0.38500
+anchor_right = 0.55000
+anchor_bottom = 0.44000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Pular"
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="pular" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.55000
+anchor_top = 0.38500
+anchor_right = 0.74000
+anchor_bottom = 0.44300
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "..."
+
+[node name="Label_abaixar" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.26000
+anchor_top = 0.46000
+anchor_right = 0.55000
+anchor_bottom = 0.51500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Abaixar"
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="abaixar" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.55000
+anchor_top = 0.46000
+anchor_right = 0.74000
+anchor_bottom = 0.51800
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "..."
+
+[node name="Label_atirar" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.26000
+anchor_top = 0.53500
+anchor_right = 0.55000
+anchor_bottom = 0.59000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Atirar / mirar"
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="atirar" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.55000
+anchor_top = 0.53500
+anchor_right = 0.74000
+anchor_bottom = 0.59300
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "..."
+
+[node name="Label_interagir" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.26000
+anchor_top = 0.61000
+anchor_right = 0.55000
+anchor_bottom = 0.66500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Interagir"
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="interagir" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.55000
+anchor_top = 0.61000
+anchor_right = 0.74000
+anchor_bottom = 0.66800
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "..."
+
+[node name="VolumeLabel" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.26000
+anchor_top = 0.70000
+anchor_right = 0.55000
+anchor_bottom = 0.75000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Volume geral"
+horizontal_alignment = 0
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Volume" type="HSlider" parent="."]
+layout_mode = 1
+anchor_left = 0.55000
+anchor_top = 0.71000
+anchor_right = 0.74000
+anchor_bottom = 0.75000
+min_value = 0.0
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="Mensagem" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.24000
+anchor_top = 0.76000
+anchor_right = 0.76000
+anchor_bottom = 0.81500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(1, 0.68, 0.4, 1)
+text = ""
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Restaurar" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.24000
+anchor_top = 0.84000
+anchor_right = 0.40000
+anchor_bottom = 0.90500
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "RESTAURAR"
+
+[node name="Voltar" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.42000
+anchor_top = 0.84000
+anchor_right = 0.56000
+anchor_bottom = 0.90500
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "VOLTAR"
+
+[node name="Continuar" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.58000
+anchor_top = 0.84000
+anchor_right = 0.76000
+anchor_bottom = 0.90500
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "CONTINUAR"
+
+[connection signal="pressed" from="Restaurar" to="." method="_restaurar"]
+
+[connection signal="pressed" from="Voltar" to="." method="_voltar"]
+
+[connection signal="pressed" from="Continuar" to="." method="_continuar"]

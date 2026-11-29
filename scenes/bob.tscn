@@ -1,0 +1,182 @@
+[gd_scene format=4]
+
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_00.png" id="v10f0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_01.png" id="v10f1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_02.png" id="v10f2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_03.png" id="v10f3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_04.png" id="v10f4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_05.png" id="v10f5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_06.png" id="v10f6"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_07.png" id="v10f7"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_08.png" id="v10f8"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_09.png" id="v10f9"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_10.png" id="v10f10"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_11.png" id="v10f11"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_12.png" id="v10f12"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_13.png" id="v10f13"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_14.png" id="v10f14"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_15.png" id="v10f15"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_16.png" id="v10f16"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_17.png" id="v10f17"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_18.png" id="v10f18"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_19.png" id="v10f19"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_20.png" id="v10f20"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_21.png" id="v10f21"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_22.png" id="v10f22"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_23.png" id="v10f23"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_24.png" id="v10f24"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_25.png" id="v10f25"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/bob_26.png" id="v10f26"]
+
+[ext_resource type="Script" uid="uid://bpsmpxgqgsapi" path="res://scripts/bob.gd" id="2_t3h8v"]
+[ext_resource type="AudioStream" path="res://sons/tiros.tres" id="14_tiro"]
+[ext_resource type="AudioStream" path="res://sons/mortes_bob.tres" id="15_morte"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c6aug"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("v10f0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f3")
+}],
+"loop": 0,
+"name": &"death",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("v10f4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f9")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("v10f10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f11")
+}],
+"loop": 0,
+"name": &"shoot",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("v10f12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f15")
+}],
+"loop": 1,
+"name": &"stop",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("v10f16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("v10f26")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0nbrw"]
+size = Vector2(18, 32)
+
+[node name="BOB" type="CharacterBody2D"]
+texture_filter = 1
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("2_t3h8v")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+z_index = 2
+position = Vector2(11, -7)
+sprite_frames = SubResource("SpriteFrames_c6aug")
+animation = &"stop"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_0nbrw")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2.3, 2.3)
+limit_left = 0
+limit_right = 3600
+limit_top = -1180
+limit_bottom = 420
+position_smoothing_enabled = true
+position_smoothing_speed = 7.0
+position = Vector2(0, -32)
+
+[node name="saidaTiro" type="Marker2D" parent="."]
+position = Vector2(23, -7)
+
+[node name="SomTiro" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("14_tiro")
+volume_db = -10.0
+
+[node name="SomMorte" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("15_morte")
+volume_db = -8.0

@@ -1,0 +1,78 @@
+[gd_scene format=4]
+
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/saltador_00.png" id="v10f0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/saltador_01.png" id="v10f1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/saltador_02.png" id="v10f2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/saltador_03.png" id="v10f3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_10/quadros/saltador_04.png" id="v10f4"]
+
+[ext_resource type="Script" path="res://scripts/enemies/maq1.gd" id="1"]
+[ext_resource type="AudioStream" path="res://sons/mortes_inimigos.tres" id="3"]
+
+[sub_resource type="SpriteFrames" id="Anim"]
+animations = [{"frames": [{"duration": 1.0, "texture": ExtResource("v10f0")}, {"duration": 1.0, "texture": ExtResource("v10f1")}, {"duration": 1.0, "texture": ExtResource("v10f2")}, {"duration": 1.0, "texture": ExtResource("v10f3")}], "loop": 1, "name": &"walk", "speed": 7.0}, {"frames": [{"duration": 1.0, "texture": ExtResource("v10f4")}], "loop": 1, "name": &"jump", "speed": 5.0}]
+
+[sub_resource type="RectangleShape2D" id="Corpo"]
+size = Vector2(30, 24)
+
+[sub_resource type="RectangleShape2D" id="Contato"]
+size = Vector2(36, 30)
+
+[sub_resource type="StyleBoxFlat" id="VidaFundo"]
+bg_color = Color(0.24, 0.16, 0.23, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.025, 0.07, 0.11, 1)
+
+[sub_resource type="StyleBoxFlat" id="VidaCheia"]
+bg_color = Color(0.34, 0.84, 0.69, 1)
+
+[node name="Saltador" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1")
+velocidade = 58.0
+vida_maxima = 240
+movimento = 0
+invencivel = true
+distancia_patrulha = 90.0
+impulso_pulo = -250.0
+intervalo_pulo = 1.9
+sprite_original_olha_direita = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+z_index = 2
+position = Vector2(0, -4)
+scale = Vector2(1, 1)
+sprite_frames = SubResource("Anim")
+animation = &"walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Corpo")
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("Contato")
+
+[node name="SomMorte" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3")
+volume_db = -9.0
+
+[node name="BarraVida" type="ProgressBar" parent="."]
+offset_left = -15.0
+offset_top = -25.0
+offset_right = 15.0
+offset_bottom = -20.0
+mouse_filter = 2
+z_index = 3
+theme_override_styles/background = SubResource("VidaFundo")
+theme_override_styles/fill = SubResource("VidaCheia")
+max_value = 100.0
+value = 100.0
+show_percentage = false

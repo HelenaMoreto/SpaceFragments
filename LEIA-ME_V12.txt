@@ -1,0 +1,8 @@
+SPACE FRAGMENTS — VERSÃO 12
+
+Correções sobre a versão 11.
+- Quatro recursos AnimatedTexture com 60 PNGs independentes por planeta (240 quadros), eliminando o uso de AtlasTexture nos menus. Os nós TextureRect permanecem editáveis.
+- Chefão do mapa 2: Evil Wizard 2, arte original do ZIP enviado, licença CC0. 46 quadros em oito animações. Corrida, dois ataques e morte ligados ao comportamento já existente. Os demais movimentos estão disponíveis no SpriteFrames.
+- Mantidos os mapas, HP, ataques, pontuação, controles, dificuldades e história.
+
+Abra project.godot e pressione F5. Validação estática; execução no Godot não disponível neste ambiente.

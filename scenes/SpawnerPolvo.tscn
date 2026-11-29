@@ -1,0 +1,12 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://scripts/Spawner.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/polvo.tscn" id="2"]
+
+[node name="SpawnerPolvo" type="Node2D"]
+script = ExtResource("1")
+cena_inimigo = ExtResource("2")
+quantidade = 5
+conta_objetivo = false
+espacamento = 410.0
+distancia_spawn = 300.0

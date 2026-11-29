@@ -1,0 +1,317 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/telas_v11.gd" id="script"]
+
+[ext_resource type="Theme" path="res://ui/tema_menu_v11.tres" id="theme"]
+
+[ext_resource type="Texture2D" path="res://sprites/menu/70030a9d-2e51-4541-8078-f07e35d064fc.png" id="Fundo"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_buraco.tres" id="Buraco"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_terra.tres" id="Terra"]
+
+[ext_resource type="Texture2D" path="res://ui/anim_marte.tres" id="Marte"]
+
+[node name="Dificuldade" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("theme")
+script = ExtResource("script")
+modo = "dificuldade"
+
+[node name="Fundo" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.00000
+anchor_top = 0.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+texture = ExtResource("Fundo")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Buraco" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = -0.04000
+anchor_top = 0.17000
+anchor_right = 0.49000
+anchor_bottom = 0.96000
+mouse_filter = 2
+texture = ExtResource("Buraco")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Terra" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.81000
+anchor_top = -0.03500
+anchor_right = 0.99000
+anchor_bottom = 0.24500
+mouse_filter = 2
+texture = ExtResource("Terra")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Marte" type="TextureRect" parent="."]
+layout_mode = 1
+anchor_left = 0.85000
+anchor_top = 0.77000
+anchor_right = 1.00000
+anchor_bottom = 1.01000
+mouse_filter = 2
+texture = ExtResource("Marte")
+expand_mode = 1
+stretch_mode = 5
+texture_filter = 1
+
+[node name="Sombra" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.00000
+anchor_top = 0.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+color = Color(0.015, 0.025, 0.08, 0.18)
+
+[node name="Escurecer" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.00000
+anchor_top = 0.00000
+anchor_right = 1.00000
+anchor_bottom = 1.00000
+mouse_filter = 2
+color = Color(0.01, 0.02, 0.06, 0.35)
+
+[node name="Identificacao" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.12000
+anchor_top = 0.08000
+anchor_right = 0.88000
+anchor_bottom = 0.14000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "SPACE FRAGMENTS  /  PREPARAÇÃO DA MISSÃO"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Titulo" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.09000
+anchor_top = 0.14000
+anchor_right = 0.91000
+anchor_bottom = 0.27000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 40
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "ESCOLHA A DIFICULDADE"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Subtitulo" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.10000
+anchor_top = 0.28000
+anchor_right = 0.90000
+anchor_bottom = 0.35000
+mouse_filter = 2
+theme_override_font_sizes/font_size = 19
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "A missão é a mesma. O que muda é a sua margem para errar."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Cartao0" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.10000
+anchor_top = 0.40000
+anchor_right = 0.35000
+anchor_bottom = 0.76000
+mouse_filter = 2
+color = Color(0.02, 0.075, 0.12, 0.94)
+
+[node name="Linha0" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.10000
+anchor_top = 0.40000
+anchor_right = 0.35000
+anchor_bottom = 0.40600
+mouse_filter = 2
+color = Color(0.45, 0.89, 0.71, 1)
+
+[node name="Nivel0" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.11500
+anchor_top = 0.42000
+anchor_right = 0.33500
+anchor_bottom = 0.49500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 27
+theme_override_colors/font_color = Color(0.45, 0.89, 0.71, 1)
+text = "FÁCIL"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Descricao0" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.11700
+anchor_top = 0.51000
+anchor_right = 0.33300
+anchor_bottom = 0.64500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Vida regenera automaticamente.\nSem Game Over: retorne ao checkpoint."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Selecionar0" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.12500
+anchor_top = 0.67000
+anchor_right = 0.32500
+anchor_bottom = 0.73500
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "SELECIONAR"
+
+[node name="Cartao1" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.37000
+anchor_top = 0.40000
+anchor_right = 0.62000
+anchor_bottom = 0.76000
+mouse_filter = 2
+color = Color(0.02, 0.075, 0.12, 0.94)
+
+[node name="Linha1" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.37000
+anchor_top = 0.40000
+anchor_right = 0.62000
+anchor_bottom = 0.40600
+mouse_filter = 2
+color = Color(0.45, 0.86, 0.94, 1)
+
+[node name="Nivel1" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.38500
+anchor_top = 0.42000
+anchor_right = 0.60500
+anchor_bottom = 0.49500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 27
+theme_override_colors/font_color = Color(0.45, 0.86, 0.94, 1)
+text = "MÉDIO"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Descricao1" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.38700
+anchor_top = 0.51000
+anchor_right = 0.60300
+anchor_bottom = 0.64500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Cinco vidas por mapa.\nAo entrar no mapa 2, recupere todas."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Selecionar1" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.39500
+anchor_top = 0.67000
+anchor_right = 0.59500
+anchor_bottom = 0.73500
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "SELECIONAR"
+
+[node name="Cartao2" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.64000
+anchor_top = 0.40000
+anchor_right = 0.89000
+anchor_bottom = 0.76000
+mouse_filter = 2
+color = Color(0.02, 0.075, 0.12, 0.94)
+
+[node name="Linha2" type="ColorRect" parent="."]
+layout_mode = 1
+anchor_left = 0.64000
+anchor_top = 0.40000
+anchor_right = 0.89000
+anchor_bottom = 0.40600
+mouse_filter = 2
+color = Color(1, 0.68, 0.4, 1)
+
+[node name="Nivel2" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.65500
+anchor_top = 0.42000
+anchor_right = 0.87500
+anchor_bottom = 0.49500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 27
+theme_override_colors/font_color = Color(1, 0.68, 0.4, 1)
+text = "DIFÍCIL"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Descricao2" type="Label" parent="."]
+layout_mode = 1
+anchor_left = 0.65700
+anchor_top = 0.51000
+anchor_right = 0.87300
+anchor_bottom = 0.64500
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(0.84, 0.96, 1, 1)
+text = "Cinco vidas para os dois mapas.\nSem regeneração."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Selecionar2" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.66500
+anchor_top = 0.67000
+anchor_right = 0.86500
+anchor_bottom = 0.73500
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 17
+text = "SELECIONAR"
+
+[node name="Voltar" type="Button" parent="."]
+layout_mode = 1
+anchor_left = 0.40000
+anchor_top = 0.84000
+anchor_right = 0.60000
+anchor_bottom = 0.92000
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 20
+text = "VOLTAR"
+
+[connection signal="pressed" from="Selecionar0" to="." method="_nivel0"]
+
+[connection signal="pressed" from="Selecionar1" to="." method="_nivel1"]
+
+[connection signal="pressed" from="Selecionar2" to="." method="_nivel2"]
+
+[connection signal="pressed" from="Voltar" to="." method="_voltar_controles"]

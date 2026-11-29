@@ -1,0 +1,15 @@
+WARPED - RECURSOS ORGANIZADOS
+
+01_Personagens: protagonista, folhas de animacao PNG, quadros separados, GIFs e PSDs.
+02_Inimigos: caranguejo, saltador e polvo, com as animacoes disponiveis.
+03_Efeitos: disparo, impacto, morte do inimigo e melhoria coletavel.
+04_Fundos: fundo e planos intermediarios para Parallax.
+05_Cenarios_e_plataformas: tileset, paredes, demonstracao e PSD do cenario.
+06_Objetos_e_decoracoes: portoes, pedras, plantas, estalactite e folha de objetos.
+07_Artes_e_interface: arte conceitual e tela de titulo editavel.
+08_Musicas: MP3 e OGG em loop.
+09_Licencas_e_documentos: PDFs originais, sem alteracao de conteudo.
+10_Demonstracao_Phaser: projeto web original. Os nomes internos foram mantidos para preservar as referencias do codigo. As imagens de titulo, instrucoes, creditos e carregamento tambem estao em assets/sprites nessa pasta. Nao e um projeto Godot.
+
+Para o Godot, use os PNGs das pastas 01 a 06 e o OGG da pasta 08. GIFs sao demonstracoes; PSDs sao editaveis. Confira as dimensoes de cada imagem antes de configurar o TileSet ou AnimatedSprite2D.
+Os arquivos originais foram preservados byte por byte; apenas caminhos e nomes foram alterados fora da demonstracao. Arquivos auxiliares do macOS foram excluidos.

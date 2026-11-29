@@ -1,0 +1,185 @@
+[gd_resource type="AnimatedTexture" load_steps=61 format=3]
+
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/00.png" id="f0"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/01.png" id="f1"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/02.png" id="f2"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/03.png" id="f3"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/04.png" id="f4"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/05.png" id="f5"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/06.png" id="f6"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/07.png" id="f7"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/08.png" id="f8"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/09.png" id="f9"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/10.png" id="f10"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/11.png" id="f11"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/12.png" id="f12"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/13.png" id="f13"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/14.png" id="f14"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/15.png" id="f15"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/16.png" id="f16"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/17.png" id="f17"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/18.png" id="f18"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/19.png" id="f19"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/20.png" id="f20"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/21.png" id="f21"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/22.png" id="f22"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/23.png" id="f23"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/24.png" id="f24"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/25.png" id="f25"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/26.png" id="f26"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/27.png" id="f27"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/28.png" id="f28"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/29.png" id="f29"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/30.png" id="f30"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/31.png" id="f31"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/32.png" id="f32"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/33.png" id="f33"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/34.png" id="f34"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/35.png" id="f35"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/36.png" id="f36"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/37.png" id="f37"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/38.png" id="f38"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/39.png" id="f39"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/40.png" id="f40"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/41.png" id="f41"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/42.png" id="f42"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/43.png" id="f43"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/44.png" id="f44"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/45.png" id="f45"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/46.png" id="f46"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/47.png" id="f47"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/48.png" id="f48"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/49.png" id="f49"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/50.png" id="f50"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/51.png" id="f51"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/52.png" id="f52"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/53.png" id="f53"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/54.png" id="f54"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/55.png" id="f55"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/56.png" id="f56"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/57.png" id="f57"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/58.png" id="f58"]
+[ext_resource type="Texture2D" path="res://sprites/Versao_12/Planetas/lua/59.png" id="f59"]
+
+[resource]
+frames = 60
+frame_0/texture = ExtResource("f0")
+frame_0/duration = 0.17
+frame_1/texture = ExtResource("f1")
+frame_1/duration = 0.17
+frame_2/texture = ExtResource("f2")
+frame_2/duration = 0.17
+frame_3/texture = ExtResource("f3")
+frame_3/duration = 0.17
+frame_4/texture = ExtResource("f4")
+frame_4/duration = 0.17
+frame_5/texture = ExtResource("f5")
+frame_5/duration = 0.17
+frame_6/texture = ExtResource("f6")
+frame_6/duration = 0.17
+frame_7/texture = ExtResource("f7")
+frame_7/duration = 0.17
+frame_8/texture = ExtResource("f8")
+frame_8/duration = 0.17
+frame_9/texture = ExtResource("f9")
+frame_9/duration = 0.17
+frame_10/texture = ExtResource("f10")
+frame_10/duration = 0.17
+frame_11/texture = ExtResource("f11")
+frame_11/duration = 0.17
+frame_12/texture = ExtResource("f12")
+frame_12/duration = 0.17
+frame_13/texture = ExtResource("f13")
+frame_13/duration = 0.17
+frame_14/texture = ExtResource("f14")
+frame_14/duration = 0.17
+frame_15/texture = ExtResource("f15")
+frame_15/duration = 0.17
+frame_16/texture = ExtResource("f16")
+frame_16/duration = 0.17
+frame_17/texture = ExtResource("f17")
+frame_17/duration = 0.17
+frame_18/texture = ExtResource("f18")
+frame_18/duration = 0.17
+frame_19/texture = ExtResource("f19")
+frame_19/duration = 0.17
+frame_20/texture = ExtResource("f20")
+frame_20/duration = 0.17
+frame_21/texture = ExtResource("f21")
+frame_21/duration = 0.17
+frame_22/texture = ExtResource("f22")
+frame_22/duration = 0.17
+frame_23/texture = ExtResource("f23")
+frame_23/duration = 0.17
+frame_24/texture = ExtResource("f24")
+frame_24/duration = 0.17
+frame_25/texture = ExtResource("f25")
+frame_25/duration = 0.17
+frame_26/texture = ExtResource("f26")
+frame_26/duration = 0.17
+frame_27/texture = ExtResource("f27")
+frame_27/duration = 0.17
+frame_28/texture = ExtResource("f28")
+frame_28/duration = 0.17
+frame_29/texture = ExtResource("f29")
+frame_29/duration = 0.17
+frame_30/texture = ExtResource("f30")
+frame_30/duration = 0.17
+frame_31/texture = ExtResource("f31")
+frame_31/duration = 0.17
+frame_32/texture = ExtResource("f32")
+frame_32/duration = 0.17
+frame_33/texture = ExtResource("f33")
+frame_33/duration = 0.17
+frame_34/texture = ExtResource("f34")
+frame_34/duration = 0.17
+frame_35/texture = ExtResource("f35")
+frame_35/duration = 0.17
+frame_36/texture = ExtResource("f36")
+frame_36/duration = 0.17
+frame_37/texture = ExtResource("f37")
+frame_37/duration = 0.17
+frame_38/texture = ExtResource("f38")
+frame_38/duration = 0.17
+frame_39/texture = ExtResource("f39")
+frame_39/duration = 0.17
+frame_40/texture = ExtResource("f40")
+frame_40/duration = 0.17
+frame_41/texture = ExtResource("f41")
+frame_41/duration = 0.17
+frame_42/texture = ExtResource("f42")
+frame_42/duration = 0.17
+frame_43/texture = ExtResource("f43")
+frame_43/duration = 0.17
+frame_44/texture = ExtResource("f44")
+frame_44/duration = 0.17
+frame_45/texture = ExtResource("f45")
+frame_45/duration = 0.17
+frame_46/texture = ExtResource("f46")
+frame_46/duration = 0.17
+frame_47/texture = ExtResource("f47")
+frame_47/duration = 0.17
+frame_48/texture = ExtResource("f48")
+frame_48/duration = 0.17
+frame_49/texture = ExtResource("f49")
+frame_49/duration = 0.17
+frame_50/texture = ExtResource("f50")
+frame_50/duration = 0.17
+frame_51/texture = ExtResource("f51")
+frame_51/duration = 0.17
+frame_52/texture = ExtResource("f52")
+frame_52/duration = 0.17
+frame_53/texture = ExtResource("f53")
+frame_53/duration = 0.17
+frame_54/texture = ExtResource("f54")
+frame_54/duration = 0.17
+frame_55/texture = ExtResource("f55")
+frame_55/duration = 0.17
+frame_56/texture = ExtResource("f56")
+frame_56/duration = 0.17
+frame_57/texture = ExtResource("f57")
+frame_57/duration = 0.17
+frame_58/texture = ExtResource("f58")
+frame_58/duration = 0.17
+frame_59/texture = ExtResource("f59")
+frame_59/duration = 0.17

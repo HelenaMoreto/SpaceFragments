@@ -1,0 +1,116 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://scripts/navegacao.gd" id="1"]
+[ext_resource type="Texture2D" path="res://sprites/menu/70030a9d-2e51-4541-8078-f07e35d064fc.png" id="2"]
+[ext_resource type="Theme" path="res://ui/tema_espacial.tres" id="3"]
+
+[node name="Introducao" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3")
+script = ExtResource("1")
+proxima_cena = "res://scenes/mapa1.tscn"
+cena_anterior = "res://scenes/menu.tscn"
+
+[node name="FundoEspacial" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Sombra" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.01, 0.025, 0.045, 0.49)
+
+[node name="Centralizar" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Painel" type="PanelContainer" parent="Centralizar"]
+custom_minimum_size = Vector2(720, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Margem" type="MarginContainer" parent="Centralizar/Painel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 38
+theme_override_constants/margin_right = 38
+theme_override_constants/margin_top = 22
+theme_override_constants/margin_bottom = 22
+
+[node name="Conteudo" type="VBoxContainer" parent="Centralizar/Painel/Margem"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 9
+
+[node name="Identificacao" type="Label" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 15
+text = "TRANSMISSÃO DE EMERGÊNCIA  /  FASE 01"
+theme_override_colors/font_color = Color(0.39, 0.88, 0.85, 1)
+
+[node name="Titulo" type="Label" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 34
+text = "A BASE FOI INVADIDA"
+theme_override_colors/font_color = Color(0.95, 0.99, 1, 1)
+
+[node name="Divisor" type="HSeparator" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Historia" type="Label" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 18
+text = "BOB está preso em uma base espacial tomada por alienígenas. Com as comunicações interrompidas, ele precisa escapar antes que seja tarde.\n\nDo lado de fora, atravesse os corpos celestes e alcance a próxima base segura. Suas vidas seguem a dificuldade escolhida.\n\nUse os comandos configurados antes da partida. Mire com o mouse e dispare com o comando escolhido."
+autowrap_mode = 3
+
+[node name="Missao" type="Label" parent="Centralizar/Painel/Margem/Conteudo"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+text = "OBJETIVO: elimine os inimigos com barra de vida para liberar a saída. Desvie dos polvos e saltadores."
+theme_override_colors/font_color = Color(1, 0.67, 0.42, 1)
+autowrap_mode = 3
+
+[node name="Comecar" type="Button" parent="Centralizar/Painel/Margem/Conteudo"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "INICIAR MISSÃO"
+
+[node name="Voltar" type="Button" parent="Centralizar/Painel/Margem/Conteudo"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "VOLTAR AO MENU"
+
+[connection signal="pressed" from="Centralizar/Painel/Margem/Conteudo/Comecar" to="." method="_avancar"]
+
+[connection signal="pressed" from="Centralizar/Painel/Margem/Conteudo/Voltar" to="." method="_voltar"]

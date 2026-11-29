@@ -1,0 +1,539 @@
+[gd_scene format=3 uid="uid://drg7midyhlnoy"]
+
+[ext_resource type="PackedScene" path="res://scenes/bob.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://dlp6r3ax7xmpv" path="res://sprites/Recursos_Espaciais/04_Fundos/Espaco/Versao_classica/Camadas/fundo_espacial.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cixg8eb60kfii" path="res://sprites/Recursos_Espaciais/04_Fundos/Espaco/Versao_classica/Camadas/estrelas.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dwd2687rvnhnq" path="res://sprites/Recursos_Espaciais/04_Fundos/Espaco/Versao_classica/Camadas/planetas_distantes.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dm8o0pt4hxmab" path="res://sprites/Recursos_Espaciais/04_Fundos/Espaco/Versao_classica/Camadas/planeta_grande.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://riyqf8h6klq0" path="res://sprites/Recursos_Espaciais/04_Fundos/Espaco/Versao_classica/Camadas/planeta_com_aneis.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ddbvvifqs2hnr" path="res://sprites/Recursos_Espaciais/04_Fundos/Cenarios/Ambiente_alienigena/Camadas/fundo.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://0kn8y6kbo2kq" path="res://sprites/Recursos_Espaciais/04_Fundos/Cenarios/Ambiente_alienigena/Camadas/estruturas_distantes.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://kf3cbd6vcucu" path="res://sprites/Space6_extras/alien_plat_small.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bwgyd1p0dv51c" path="res://sprites/Space6_extras/alien_plat_medium.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://b6xq1w1fgrpbq" path="res://sprites/Space6_extras/alien_plat_large.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dfi2eqe7n7msv" path="res://sprites/Space6_extras/alien_ledge.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://du0m7of6hlkb" path="res://sprites/Space6_extras/alien_wall.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://copwsh0bhn70f" path="res://sprites/Recursos_Espaciais/04_Fundos/Espaco/Versao_azul/Camadas/asteroide_01.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://hpwlc1lkq65k" path="res://sprites/Recursos_Espaciais/04_Fundos/Espaco/Versao_azul/Camadas/asteroide_02.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://dd34a0aglrx87" path="res://sprites/Warped_Organizado/06_Objetos_e_decoracoes/Imagens/portao_02.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://cgtluc56sfmv" path="res://sprites/Warped_Organizado/06_Objetos_e_decoracoes/Imagens/cabeca_de_pedra.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://bse37r3ttcje8" path="res://sprites/Warped_Organizado/06_Objetos_e_decoracoes/Imagens/planta_pequena.png" id="19"]
+[ext_resource type="Script" uid="uid://b1eurklxku6g6" path="res://scripts/queda.gd" id="20"]
+[ext_resource type="Script" uid="uid://deufuk2e7srrg" path="res://scripts/base_segura.gd" id="21"]
+[ext_resource type="PackedScene" path="res://scenes/mech1.tscn" id="22"]
+[ext_resource type="PackedScene" path="res://scenes/mech2.tscn" id="23"]
+[ext_resource type="PackedScene" path="res://scenes/saltador.tscn" id="24"]
+[ext_resource type="PackedScene" path="res://scenes/polvo.tscn" id="25"]
+[ext_resource type="PackedScene" path="res://scenes/alien_atirador.tscn" id="26"]
+
+[sub_resource type="RectangleShape2D" id="Plat128"]
+size = Vector2(120, 14)
+
+[sub_resource type="RectangleShape2D" id="Plat96"]
+size = Vector2(90, 14)
+
+[sub_resource type="RectangleShape2D" id="WallTall"]
+size = Vector2(22, 190)
+
+[sub_resource type="RectangleShape2D" id="Plat64"]
+size = Vector2(56, 14)
+
+[sub_resource type="RectangleShape2D" id="WallShort"]
+size = Vector2(22, 130)
+
+[sub_resource type="RectangleShape2D" id="Bound"]
+size = Vector2(32, 1700)
+
+[sub_resource type="RectangleShape2D" id="Fall"]
+size = Vector2(3800, 60)
+
+[sub_resource type="RectangleShape2D" id="Door"]
+size = Vector2(64, 90)
+
+[sub_resource type="TileSet" id="TileSet_3eeao"]
+
+[node name="Mapa2" type="Node2D" unique_id=32367636]
+texture_filter = 1
+
+[node name="Fundos" type="Node2D" parent="." unique_id=967692687]
+z_index = -20
+
+[node name="CorFundo" type="ColorRect" parent="Fundos" unique_id=275998996]
+offset_left = -552.0
+offset_top = -1694.0
+offset_right = 4348.0
+offset_bottom = 906.0
+mouse_filter = 2
+color = Color(0.02, 0.018, 0.055, 1)
+
+[node name="Espaco" type="Parallax2D" parent="Fundos" unique_id=832705993]
+z_index = -5
+scroll_scale = Vector2(0.04, 0.06)
+repeat_size = Vector2(272, 160)
+repeat_times = 16
+
+[node name="Fundo" type="Sprite2D" parent="Fundos/Espaco" unique_id=1724701937]
+position = Vector2(-100, -1120)
+scale = Vector2(3.4, 3.4)
+texture = ExtResource("3")
+centered = false
+
+[node name="Estrelas" type="Parallax2D" parent="Fundos" unique_id=2090616859]
+z_index = -4
+scroll_scale = Vector2(0.08, 0.12)
+repeat_size = Vector2(272, 160)
+repeat_times = 16
+
+[node name="Imagem" type="Sprite2D" parent="Fundos/Estrelas" unique_id=1481242894]
+modulate = Color(0.85, 0.93, 1, 0.75)
+position = Vector2(-100, -1120)
+scale = Vector2(3.4, 3.4)
+texture = ExtResource("4")
+centered = false
+
+[node name="PlanetasDistantes" type="Parallax2D" parent="Fundos" unique_id=1884088441]
+z_index = -3
+scroll_scale = Vector2(0.12, 0.16)
+repeat_size = Vector2(272, 160)
+repeat_times = 14
+
+[node name="Imagem" type="Sprite2D" parent="Fundos/PlanetasDistantes" unique_id=667793199]
+position = Vector2(-100, -1120)
+scale = Vector2(3.4, 3.4)
+texture = ExtResource("5")
+centered = false
+
+[node name="Planetas" type="Node2D" parent="Fundos" unique_id=1725600149]
+z_index = -2
+
+[node name="PlanetaVermelho" type="Sprite2D" parent="Fundos/Planetas" unique_id=288563914]
+modulate = Color(1, 0.55, 0.43, 0.92)
+position = Vector2(2780, -910)
+scale = Vector2(2.9, 2.9)
+texture = ExtResource("6")
+
+[node name="PlanetaAneis" type="Sprite2D" parent="Fundos/Planetas" unique_id=373713281]
+modulate = Color(0.65, 0.77, 1, 0.8)
+position = Vector2(650, -760)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("7")
+
+[node name="Meteoro1" type="Sprite2D" parent="Fundos/Planetas" unique_id=799391226]
+modulate = Color(0.8, 0.88, 0.95, 0.68)
+position = Vector2(2100, -640)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("15")
+
+[node name="Meteoro2" type="Sprite2D" parent="Fundos/Planetas" unique_id=685455011]
+modulate = Color(0.9, 0.95, 1, 0.62)
+position = Vector2(1180, -420)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("16")
+
+[node name="AlienCeu" type="Parallax2D" parent="Fundos" unique_id=665241045]
+z_index = -1
+scroll_scale = Vector2(0.18, 0.22)
+repeat_size = Vector2(192, 176)
+repeat_times = 10
+
+[node name="Imagem" type="Sprite2D" parent="Fundos/AlienCeu" unique_id=56580447]
+modulate = Color(0.35, 0.45, 0.55, 0.72)
+position = Vector2(-160, -980)
+scale = Vector2(3, 3)
+texture = ExtResource("8")
+centered = false
+
+[node name="EstruturasDistantes" type="Parallax2D" parent="Fundos" unique_id=1351877661]
+scroll_scale = Vector2(0.28, 0.3)
+repeat_size = Vector2(416, 176)
+repeat_times = 10
+
+[node name="Imagem" type="Sprite2D" parent="Fundos/EstruturasDistantes" unique_id=1275579835]
+modulate = Color(0.5, 0.66, 0.72, 0.82)
+position = Vector2(-160, -970)
+scale = Vector2(2.6, 2.6)
+texture = ExtResource("9")
+centered = false
+
+[node name="Cenario" type="Node2D" parent="." unique_id=462271549]
+
+[node name="Plataformas" type="Node2D" parent="Cenario" unique_id=1205755239]
+
+[node name="InicioA" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=305843427]
+position = Vector2(120, 260)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/InicioA" unique_id=1142584897]
+shape = SubResource("Plat128")
+
+[node name="InicioB" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=1167468790]
+position = Vector2(300, 260)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/InicioB" unique_id=2059451370]
+shape = SubResource("Plat96")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/InicioB" unique_id=770423325]
+texture = ExtResource("11")
+
+[node name="Parede1Esq" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=362929069]
+position = Vector2(520, 160)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Parede1Esq" unique_id=941003763]
+shape = SubResource("WallTall")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Parede1Esq" unique_id=304820222]
+texture = ExtResource("14")
+
+[node name="Parede1Dir" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=1261232945]
+position = Vector2(690, 110)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Parede1Dir" unique_id=2133617682]
+shape = SubResource("WallTall")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Parede1Dir" unique_id=1853223477]
+texture = ExtResource("14")
+
+[node name="Pausa1" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=144534799]
+position = Vector2(620, 165)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Pausa1" unique_id=148349275]
+shape = SubResource("Plat64")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Pausa1" unique_id=1633569697]
+texture = ExtResource("10")
+
+[node name="Topo1" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=1666245636]
+position = Vector2(840, 20)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Topo1" unique_id=505901581]
+shape = SubResource("Plat128")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Topo1" unique_id=32529402]
+texture = ExtResource("12")
+
+[node name="Ponte1" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=1235419024]
+position = Vector2(1040, -70)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Ponte1" unique_id=1566641864]
+shape = SubResource("Plat96")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Ponte1" unique_id=1713145039]
+texture = ExtResource("11")
+
+[node name="Ponte2" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=742609784]
+position = Vector2(1250, -170)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Ponte2" unique_id=2121970284]
+shape = SubResource("Plat96")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Ponte2" unique_id=1856846618]
+texture = ExtResource("11")
+
+[node name="Descida1" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=2004857032]
+position = Vector2(1470, -110)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Descida1" unique_id=1017859086]
+shape = SubResource("Plat64")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Descida1" unique_id=766690555]
+texture = ExtResource("13")
+
+[node name="Ponte3" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=444284955]
+position = Vector2(1640, -220)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Ponte3" unique_id=1723842824]
+shape = SubResource("Plat96")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Ponte3" unique_id=170413716]
+texture = ExtResource("11")
+
+[node name="Parede2Esq" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=454424063]
+position = Vector2(1850, -170)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Parede2Esq" unique_id=2077889565]
+shape = SubResource("WallShort")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Parede2Esq" unique_id=104970814]
+texture = ExtResource("14")
+
+[node name="Parede2Dir" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=762427635]
+position = Vector2(2030, -300)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Parede2Dir" unique_id=2074583303]
+shape = SubResource("WallTall")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Parede2Dir" unique_id=1101969172]
+texture = ExtResource("14")
+
+[node name="Meio1" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=451305735]
+position = Vector2(1930, -235)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Meio1" unique_id=1388113759]
+shape = SubResource("Plat64")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Meio1" unique_id=568250387]
+texture = ExtResource("10")
+
+[node name="Topo2" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=131479476]
+position = Vector2(2230, -390)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Topo2" unique_id=2103487671]
+shape = SubResource("Plat128")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Topo2" unique_id=1601316167]
+texture = ExtResource("12")
+
+[node name="QuedaIntencional" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=1948862222]
+position = Vector2(2420, -300)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/QuedaIntencional" unique_id=1812825301]
+shape = SubResource("Plat64")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/QuedaIntencional" unique_id=1384151024]
+texture = ExtResource("13")
+
+[node name="Subida3A" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=1204628732]
+position = Vector2(2550, -470)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Subida3A" unique_id=174776744]
+shape = SubResource("Plat96")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Subida3A" unique_id=2108733106]
+texture = ExtResource("11")
+
+[node name="Subida3B" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=311467276]
+position = Vector2(2740, -590)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/Subida3B" unique_id=876147006]
+shape = SubResource("Plat96")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/Subida3B" unique_id=389537728]
+texture = ExtResource("11")
+
+[node name="ParedeFinalEsq" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=857970733]
+position = Vector2(2935, -620)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/ParedeFinalEsq" unique_id=1517503089]
+shape = SubResource("WallTall")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/ParedeFinalEsq" unique_id=1045712499]
+texture = ExtResource("14")
+
+[node name="ParedeFinalDir" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=1049293985]
+position = Vector2(3115, -760)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/ParedeFinalDir" unique_id=314590719]
+shape = SubResource("WallTall")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/ParedeFinalDir" unique_id=2007853354]
+texture = ExtResource("14")
+
+[node name="PausaFinal" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=124224954]
+position = Vector2(3030, -700)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/PausaFinal" unique_id=1052683837]
+shape = SubResource("Plat64")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/PausaFinal" unique_id=1173367087]
+texture = ExtResource("10")
+
+[node name="FinalA" type="StaticBody2D" parent="Cenario/Plataformas" unique_id=207038570]
+position = Vector2(3300, -900)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cenario/Plataformas/FinalA" unique_id=1186373133]
+shape = SubResource("Plat128")
+
+[node name="Sprite2D" type="Sprite2D" parent="Cenario/Plataformas/FinalA" unique_id=660146945]
+texture = ExtResource("12")
+
+[node name="Decoracoes" type="Node2D" parent="Cenario" unique_id=938968172]
+
+[node name="PedraA" type="Sprite2D" parent="Cenario/Decoracoes" unique_id=68153080]
+position = Vector2(335, 236)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("18")
+
+[node name="PlantaA" type="Sprite2D" parent="Cenario/Decoracoes" unique_id=1372472652]
+position = Vector2(860, -2)
+texture = ExtResource("19")
+
+[node name="PedraB" type="Sprite2D" parent="Cenario/Decoracoes" unique_id=714078993]
+position = Vector2(1260, -194)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("18")
+
+[node name="PlantaB" type="Sprite2D" parent="Cenario/Decoracoes" unique_id=1182500719]
+position = Vector2(2245, -415)
+texture = ExtResource("19")
+
+[node name="PedraC" type="Sprite2D" parent="Cenario/Decoracoes" unique_id=183283187]
+position = Vector2(3290, -924)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("18")
+
+[node name="BOB" parent="." unique_id=847563605 instance=ExtResource("1")]
+position = Vector2(70, 205)
+velocidade_movimento = 245.0
+impulso_pulo = -555.0
+protecao_respawn = 1.1
+
+[node name="Inimigos" type="Node2D" parent="." unique_id=1280632513]
+
+[node name="MechA" parent="Inimigos" unique_id=260352867 instance=ExtResource("22")]
+position = Vector2(305, 230)
+distancia_patrulha = 56.0
+velocidade = 44.0
+
+[node name="AtiradorA" parent="Inimigos" unique_id=1481621825 instance=ExtResource("26")]
+position = Vector2(1040, -96)
+distancia_patrulha = 24.0
+
+[node name="SaltadorA" parent="Inimigos" unique_id=344908622 instance=ExtResource("24")]
+position = Vector2(1260, -198)
+distancia_patrulha = 44.0
+velocidade = 60.0
+vida_maxima = 160
+
+[node name="MechB" parent="Inimigos" unique_id=693673968 instance=ExtResource("23")]
+position = Vector2(1640, -246)
+distancia_patrulha = 40.0
+velocidade = 36.0
+vida_maxima = 320
+
+[node name="AtiradorB" parent="Inimigos" unique_id=146607202 instance=ExtResource("26")]
+position = Vector2(2230, -415)
+vida_maxima = 200
+distancia_patrulha = 30.0
+intervalo_tiro = 1.1
+
+[node name="PolvoA" parent="Inimigos" unique_id=2082832320 instance=ExtResource("25")]
+position = Vector2(2540, -405)
+distancia_patrulha = 48.0
+velocidade = 32.0
+
+[node name="AtiradorC" parent="Inimigos" unique_id=1474710252 instance=ExtResource("26")]
+position = Vector2(3020, -726)
+vida_maxima = 210
+distancia_patrulha = 18.0
+intervalo_tiro = 1.0
+
+[node name="MechC" parent="Inimigos" unique_id=1209345978 instance=ExtResource("22")]
+position = Vector2(3290, -930)
+distancia_patrulha = 36.0
+velocidade = 46.0
+
+[node name="Limites" type="Node2D" parent="." unique_id=1425710523]
+
+[node name="Esquerda" type="StaticBody2D" parent="Limites" unique_id=273096652]
+position = Vector2(-30, -360)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Limites/Esquerda" unique_id=361202868]
+shape = SubResource("Bound")
+
+[node name="Direita" type="StaticBody2D" parent="Limites" unique_id=1692288816]
+position = Vector2(3560, -360)
+collision_mask = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Limites/Direita" unique_id=897225927]
+shape = SubResource("Bound")
+
+[node name="ZonaDeQueda" type="Area2D" parent="Limites" unique_id=802496326]
+position = Vector2(1750, 410)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("20")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Limites/ZonaDeQueda" unique_id=651989990]
+shape = SubResource("Fall")
+
+[node name="BaseSegura" type="Area2D" parent="." unique_id=1963425626]
+z_index = 4
+position = Vector2(3388, -962)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("21")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BaseSegura" unique_id=540113273]
+position = Vector2(0, -44)
+shape = SubResource("Door")
+
+[node name="Portao" type="Sprite2D" parent="BaseSegura" unique_id=1696190032]
+position = Vector2(0, -33)
+scale = Vector2(1.333333, 1.333333)
+texture = ExtResource("17")
+
+[node name="Placa" type="Label" parent="BaseSegura" unique_id=571070971]
+z_index = 5
+offset_left = -92.0
+offset_top = -106.0
+offset_right = 92.0
+offset_bottom = -86.0
+theme_override_colors/font_color = Color(0.83, 1, 0.93, 1)
+theme_override_colors/font_shadow_color = Color(0.02, 0.03, 0.04, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 12
+text = "BASE SEGURA"
+horizontal_alignment = 1
+
+[node name="Dica" type="Label" parent="BaseSegura" unique_id=1011730171]
+z_index = 5
+offset_left = -120.0
+offset_top = -84.0
+offset_right = 120.0
+offset_bottom = -62.0
+theme_override_colors/font_color = Color(0.5, 1, 0.8, 1)
+theme_override_colors/font_shadow_color = Color(0.02, 0.03, 0.04, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 10
+text = "E / CLIQUE PARA ENTRAR"
+horizontal_alignment = 1
+
+[node name="Ajuda" type="Label" parent="." unique_id=2077986244]
+z_index = 4
+offset_left = 2.0
+offset_top = 270.0
+offset_right = 206.0
+offset_bottom = 307.0
+theme_override_colors/font_color = Color(0.85, 0.95, 1, 0.82)
+theme_override_colors/font_shadow_color = Color(0.02, 0.03, 0.04, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 12
+text = "A/D ou setas | Espaço | F
+Use as paredes para subir"
+
+[node name="HUD" parent="." unique_id=1989868522 instance=ExtResource("2")]
+texto_sem_objetivo = "ALCANCE A BASE"
+
+[node name="Node2D" type="Node2D" parent="." unique_id=2094157469]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Node2D" unique_id=1264870369]
+tile_set = SubResource("TileSet_3eeao")
+
+[connection signal="body_entered" from="Limites/ZonaDeQueda" to="Limites/ZonaDeQueda" method="_ao_entrar"]
+[connection signal="body_entered" from="BaseSegura" to="BaseSegura" method="_ao_entrar"]
+[connection signal="body_exited" from="BaseSegura" to="BaseSegura" method="_ao_sair"]

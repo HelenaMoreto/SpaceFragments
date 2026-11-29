@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cc2r5k85xix4i"
+path="res://.godot/imported/Bipedal Mech.ogg-b867444016bbb3867d6ae3a4f746de8e.oggvorbisstr"
+
+[deps]
+
+source_file="res://sprites/Sideview Sci-Fi - Patreon Collection/Music/music bipedal mech/Bipedal Mech.ogg"
+dest_files=["res://.godot/imported/Bipedal Mech.ogg-b867444016bbb3867d6ae3a4f746de8e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

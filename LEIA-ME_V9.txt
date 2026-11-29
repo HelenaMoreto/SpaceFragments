@@ -1,0 +1,18 @@
+SPACE FRAGMENTS — VERSÃO 9
+===========================
+Abra project.godot na mesma versão do Godot 4 usada na V8 (o arquivo original indica 4.7). Aguarde a importação dos recursos e pressione F6 apenas para testar cenas isoladas; para a partida completa use F5.
+
+CONTROLES
+A/D ou setas: mover. Espaço: pular / salto na parede. F: atirar. S ou seta para baixo: abaixar e atirar agachado. E ou clique: interagir com a saída. Na história, Espaço ou botão Avançar; Esc ou Pular encerra a sequência.
+
+ALTERAÇÕES
+- Menu com fundo, astronauta e logo Space Fragments extraída da referência aprovada; a logo original Space Horizon foi mantida na pasta menu. Terra, Lua e buraco negro animados por atlas de 60 quadros (GIFs originais preservados). Jogar, Configurações, Créditos e Sair.
+- Introdução e mapa 1: 5 polvos e 5 saltadores invulneráveis; 8 inimigos obrigatórios originais; geometria do mapa preservada.
+- Partida global: cinco corações compartilhados. Queda custa um coração e retorna ao checkpoint; checkpoints não curam. Game Over em zero. Nova partida a partir do menu reinicia os valores.
+- Pontos: inimigo inicial 100 ou 175 conforme a vida; inimigo orbital 250; chefe 1500. Obstáculos invulneráveis não pontuam. O placar permanece entre os mapas.
+- Mapa 2: cenário preservado. Chefe 3200 HP, três estágios, disparos, leques, laser alto/baixo e pulso circular, avisos visuais e escudo fora da arena. Sprite original novo com 8 quadros por animação em sprites/Versao_9 (andar, parado, ataque, ataque2 e morte).
+- Ao entrar na base após o chefe: história com img1 a img6, texto em português, fades, digitação, avanço manual ou automático, trilha original em três camadas de intensidade crescente e tela animada do planeta Kryon.
+- O botão Iniciar segunda fase abre um briefing de continuação: ainda não existe um mapa 3 jogável no material V8, e ele não foi inventado nesta versão.
+
+VALIDAÇÃO
+Referências res:// e recursos de cenas conferidos estaticamente. A geometria do mapa 1 é idêntica à V8; no mapa 2 foram alteradas apenas as propriedades de combate e destino da base. O executável Godot não estava disponível no ambiente de edição, portanto o jogo não foi executado; teste a abertura, a jogabilidade, o balanceamento e o fluxo completo no editor. O cache .godot foi omitido para ser regenerado pelo editor. Todos os recursos originais foram preservados, incluindo a pasta separada PixelPlanets (ignorada no import da raiz, mas permanece utilizável como projeto próprio).
